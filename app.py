@@ -198,6 +198,11 @@ def start_server():
         logging.info(f"Iniciando servidor com comando: {cmd}")
         # Redireciona a saída para um arquivo de log para depuração
         log_file = open('/var/www/html/PanelCS2_PHP_RCON2-main/server_output.log', 'a')
+        # Prepara o ambiente para o usuário 'astral'
+        env = os.environ.copy()
+        env['HOME'] = '/home/astral'
+        env['USER'] = 'astral'
+        
         subprocess.Popen(
             cmd,
             cwd=CS2_SERVER_DIR,
@@ -205,6 +210,7 @@ def start_server():
             stderr=log_file,
             stdin=subprocess.DEVNULL,
             user='astral',
+            env=env,
             start_new_session=True
         )
         
@@ -247,7 +253,7 @@ def stop_server():
 
 @app.route('/server_status', methods=['GET'])
 def server_status():
-    status_map = {0: "Parado", 1: "Rodando", 2: "Atualizando", 3: "Erro"}
+    status_map = {0: "Parado", 1: "Rodando", 2: "Atualizando", 3: "Erro", 4: "Atualizando Plugins"}
     return jsonify({
         'success': True,
         'status': status_map.get(agente_status["estado"], "Desconhecido"),
@@ -390,11 +396,49 @@ sv_talk_enemy_living "0"
         'message': 'Processo de atualização iniciado em segundo plano.'
     })
 
+@app.route('/update_plugins', methods=['POST'])
+def update_plugins():
+    if monitor.find_cs2_process():
+        return jsonify({'success': False, 'error': 'O servidor está rodando. Desligue-o antes de atualizar.'}), 400
+
+    def run_update_plugins():
+        global agente_status
+        agente_status["estado"] = 4
+        try:
+            write_agent_log("Iniciando Auto-Updater de Plugins CS2...")
+            if os.path.exists(OFFLINE_LOG_PATH):
+                open(OFFLINE_LOG_PATH, 'w').close()
+            
+            process = subprocess.Popen(
+                "bash /media/astral/HD/Counter-Strike2-Server/auto_update_plugins.sh",
+                stdout=subprocess.PIPE,
+                stderr=subprocess.STDOUT,
+                shell=True
+            )
+            while True:
+                line = process.stdout.readline()
+                if not line and process.poll() is not None:
+                    break
+                if line:
+                    decoded = line.decode('utf-8', errors='replace').strip()
+                    if decoded:
+                        write_agent_log(decoded)
+            write_agent_log("Atualização de plugins finalizada com sucesso.")
+            agente_status["estado"] = 0
+        except Exception as e:
+            write_agent_log(f"ERRO CRÍTICO NA ATUALIZAÇÃO DOS PLUGINS: {str(e)}")
+            agente_status["estado"] = 3
+            
+    threading.Thread(target=run_update_plugins, daemon=True).start()
+    return jsonify({'success': True, 'message': 'Processo de atualização de plugins iniciado em segundo plano.'})
+
 @app.route('/console_log', methods=['GET'])
 def console_log():
     # Caminhos solicitados pelo usuário
     if agente_status["estado"] == 2:
         log_path = STEAMCMD_CONSOLE_LOG
+    elif agente_status["estado"] == 4:
+        log_path = OFFLINE_LOG_PATH
     elif agente_status["is_running"]:
         log_path = '/media/astral/HD/Counter-Strike2-Server/cs2/game/csgo/addons/metamod/console.log'
         if not os.path.exists(log_path):
@@ -404,21 +448,19 @@ def console_log():
 
     try:
         if agente_status["estado"] == 0:
-            # Em vez de carregar o texto gigante e quebrar o desenho da view, apenas retorna que está off.
-            # O log_path real continuará recebendo o backup nos bastidores pela captura de finalização.
-            log_lines = [
-                "",
-                "              [ SERVIDOR OFFLINE ]",
-                "   Os detalhes do último log de desligamento",
-                "   foram salvos na raiz do agente em off_log.txt",
-                "   ▬▬▬.◙.▬▬▬",
-                "   ═▂▄▄▓▄▄▂",
-                "   ◢◤ █▀🐒▀████▄▄▄▄◢◤",
-                "   █▄ █ー ███▀▀▀▀▀▀▀╬",
-                "   ◥█████◤",
-                "   ══╩══╩═",
-                ""
-            ]
+            if os.path.exists(OFFLINE_LOG_PATH):
+                with open(OFFLINE_LOG_PATH, 'r', encoding='latin1', errors='replace') as f:
+                    lines = f.readlines()
+                    log_lines = [
+                        "              [ SERVIDOR OFFLINE ]",
+                        "   Exibindo último log (off_log.txt):",
+                        "------------------------------------------------"
+                    ] + [l.strip() for l in lines[-45:]]
+            else:
+                log_lines = [
+                    "              [ SERVIDOR OFFLINE ]",
+                    "   Nenhum log anterior encontrado."
+                ]
         else:
             if os.path.exists(log_path):
                 with open(log_path, 'r', encoding='latin1', errors='replace') as f:

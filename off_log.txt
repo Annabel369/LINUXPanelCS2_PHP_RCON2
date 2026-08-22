@@ -1,1562 +1,305 @@
-2026-07-16 20:45:43 - INFO - SteamCMD: steamcmd.sh[99895]: Starting  /media/astral/HD/Counter-Strike2-Server/steamcmd/linux32/steamcmd
-2026-07-16 20:45:43 - INFO - SteamCMD: Redirecting stderr to '/home/astral/Steam/logs/stderr.txt'
-2026-07-16 20:45:43 - INFO - SteamCMD: Logging directory: '/home/astral/Steam/logs'
-2026-07-16 20:45:43 - INFO - SteamCMD: [  0%] Checking for available updates...
-2026-07-16 20:45:43 - INFO - SteamCMD: [----] Verifying installation...
-2026-07-16 20:45:43 - INFO - SteamCMD: UpdateUI: skip show logo
-2026-07-16 20:45:43 - INFO - SteamCMD: Steam Console Client (c) Valve Corporation - version 1782532820
-2026-07-16 20:45:43 - INFO - SteamCMD: -- type 'quit' to exit --
-2026-07-16 20:45:43 - INFO - SteamCMD: Loading Steam API...[0mOK
-2026-07-16 20:45:44 - INFO - SteamCMD: [0m
-2026-07-16 20:45:45 - INFO - SteamCMD: Connecting anonymously to Steam Public...[0mOK
-2026-07-16 20:45:46 - INFO - SteamCMD: [0mWaiting for client config...[0mOK
-2026-07-16 20:45:46 - INFO - SteamCMD: [0mWaiting for user info...[0mOK
-2026-07-16 20:45:48 - INFO - SteamCMD: [0m Update state (0x61) downloading, progress: 0.00 (0 / 352117170)
-2026-07-16 20:45:50 - INFO - SteamCMD: [0m Update state (0x61) downloading, progress: 8.86 (31180074 / 352117170)
-2026-07-16 20:45:52 - INFO - SteamCMD: [0m Update state (0x61) downloading, progress: 26.83 (94478200 / 352117170)
-2026-07-16 20:45:54 - INFO - SteamCMD: [0m Update state (0x61) downloading, progress: 33.40 (117607043 / 352117170)
-2026-07-16 20:45:56 - INFO - SteamCMD: [0m Update state (0x61) downloading, progress: 41.07 (144605345 / 352117170)
-2026-07-16 20:45:58 - INFO - SteamCMD: [0m Update state (0x61) downloading, progress: 56.55 (199137491 / 352117170)
-2026-07-16 20:46:00 - INFO - SteamCMD: [0m Update state (0x61) downloading, progress: 81.22 (285995018 / 352117170)
-2026-07-16 20:46:02 - INFO - SteamCMD: [0m Update state (0x61) downloading, progress: 89.86 (316403722 / 352117170)
-2026-07-16 20:46:04 - INFO - SteamCMD: [0m Update state (0x41) staging, progress: 95.22 (335298912 / 352117170)
-2026-07-16 20:46:06 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 95.63 (336745306 / 352117170)
-2026-07-16 20:46:08 - INFO - SteamCMD: [0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
-2026-07-16 20:46:08 - INFO - SteamCMD: [0mSuccess! App '730' fully installed.
-2026-07-16 20:46:09 - INFO - SteamCMD: [0mUnloading Steam API...[0mCWorkThreadPool::~CWorkThreadPool: work processing queue not empty: 1 items discarded.
-2026-07-16 20:46:09 - INFO - SteamCMD: OK
-2026-07-16 20:46:09 - INFO - SteamCMD: [0m
-2026-07-16 20:46:09 - INFO - Verificando Metamod no gameinfo.gi...
-2026-07-16 20:46:09 - INFO - Metamod já está presente.
-2026-07-16 20:46:09 - INFO - Validando server.cfg e RCON...
-2026-07-16 20:46:09 - INFO - server.cfg já contém a RCON correta.
-2026-07-16 20:46:09 - INFO - === ATUALIZAÇÃO CONCLUÍDA COM SUCESSO ===
+2026-08-14 01:02:08 - INFO - SteamCMD: steamcmd.sh[35599]: Starting  /media/astral/HD/Counter-Strike2-Server/steamcmd/linux32/steamcmd
+2026-08-14 01:02:08 - INFO - SteamCMD: Redirecting stderr to '/home/astral/Steam/logs/stderr.txt'
+2026-08-14 01:02:08 - INFO - SteamCMD: Logging directory: '/home/astral/Steam/logs'
+2026-08-14 01:02:08 - INFO - SteamCMD: Looks like steam didn't shutdown cleanly, scheduling immediate update check
+2026-08-14 01:02:08 - INFO - SteamCMD: [  0%] Checking for available updates...
+2026-08-14 01:02:08 - INFO - SteamCMD: [----] Verifying installation...
+2026-08-14 01:02:08 - INFO - SteamCMD: UpdateUI: skip show logo
+2026-08-14 01:02:08 - INFO - SteamCMD: Steam Console Client (c) Valve Corporation - version 1785799152
+2026-08-14 01:02:08 - INFO - SteamCMD: -- type 'quit' to exit --
+2026-08-14 01:02:08 - INFO - SteamCMD: Loading Steam API...[0mOK
+2026-08-14 01:02:08 - INFO - SteamCMD: [0m
+2026-08-14 01:02:09 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 13.28 (589515407 / 4437698555)
+2026-08-14 01:02:10 - INFO - SteamCMD: Connecting anonymously to Steam Public...[0mOK
+2026-08-14 01:02:10 - INFO - SteamCMD: [0mWaiting for client config...[0mOK
+2026-08-14 01:02:10 - INFO - SteamCMD: [0mWaiting for user info...[0mOK
+2026-08-14 01:02:11 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 13.80 (612584079 / 4437698555)
+2026-08-14 01:02:13 - INFO - SteamCMD: [0m Update state (0x1) running, progress: 0.00 (0 / 0)
+2026-08-14 01:02:13 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 14.18 (629361295 / 4437698555)
+2026-08-14 01:02:15 - INFO - SteamCMD: [0m Update state (0x1) running, progress: 0.00 (0 / 0)
+2026-08-14 01:02:15 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 14.51 (644041359 / 4437698555)
+2026-08-14 01:02:17 - INFO - SteamCMD: [0mPosixFileOpen: RESOLVE_BENEATH unsupported, falling back to plain open()
+2026-08-14 01:02:17 - INFO - SteamCMD: Update state (0x41) staging, progress: 69.72 (3094113773 / 4437698555)
+2026-08-14 01:02:17 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 14.99 (665012879 / 4437698555)
+2026-08-14 01:02:19 - INFO - SteamCMD: [0m Update state (0x41) staging, progress: 72.46 (3215748589 / 4437698555)
+2026-08-14 01:02:19 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 15.17 (673401487 / 4437698555)
+2026-08-14 01:02:21 - INFO - SteamCMD: [0m Update state (0x41) staging, progress: 76.78 (3407292821 / 4437698555)
+2026-08-14 01:02:21 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 15.22 (675498639 / 4437698555)
+2026-08-14 01:02:23 - INFO - SteamCMD: [0m Update state (0x41) staging, progress: 79.45 (3525781909 / 4437698555)
+2026-08-14 01:02:23 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 15.32 (679692943 / 4437698555)
+2026-08-14 01:02:25 - INFO - SteamCMD: [0m Update state (0x41) staging, progress: 85.97 (3815095832 / 4437698555)
+2026-08-14 01:02:25 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 15.46 (685984399 / 4437698555)
+2026-08-14 01:02:27 - INFO - SteamCMD: [0m Update state (0x41) staging, progress: 90.79 (4029146969 / 4437698555)
+2026-08-14 01:02:27 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 15.51 (688081551 / 4437698555)
+2026-08-14 01:02:29 - INFO - SteamCMD: [0m Update state (0x41) staging, progress: 95.34 (4230687540 / 4437698555)
+2026-08-14 01:02:29 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 15.74 (698567311 / 4437698555)
+2026-08-14 01:02:31 - INFO - SteamCMD: [0m Update state (0x41) staging, progress: 98.46 (4369541019 / 4437698555)
+2026-08-14 01:02:31 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 16.21 (719538831 / 4437698555)
+2026-08-14 01:02:33 - INFO - SteamCMD: [0m Update state (0x41) staging, progress: 99.15 (4399949723 / 4437698555)
+2026-08-14 01:02:33 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 16.69 (740510351 / 4437698555)
+2026-08-14 01:02:35 - INFO - SteamCMD: [0m Update state (0x41) staging, progress: 99.74 (4426164219 / 4437698555)
+2026-08-14 01:02:35 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 16.97 (752896336 / 4437698555)
+2026-08-14 01:02:37 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 8.09 (359110835 / 4437698555)
+2026-08-14 01:02:37 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 17.82 (790645072 / 4437698555)
+2026-08-14 01:02:39 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 12.76 (566262995 / 4437698555)
+2026-08-14 01:02:39 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 24.87 (1103703408 / 4437698555)
+2026-08-14 01:02:41 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 22.25 (987368374 / 4437698555)
+2026-08-14 01:02:41 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 33.13 (1470280620 / 4437698555)
+2026-08-14 01:02:43 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 22.39 (993659830 / 4437698555)
+2026-08-14 01:02:43 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 33.79 (1499640748 / 4437698555)
+2026-08-14 01:02:45 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 32.25 (1431295875 / 4437698555)
+2026-08-14 01:02:45 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 34.64 (1537389484 / 4437698555)
+2026-08-14 01:02:47 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 33.01 (1464850307 / 4437698555)
+2026-08-14 01:02:47 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 35.35 (1568846764 / 4437698555)
+2026-08-14 01:02:49 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 33.48 (1485821827 / 4437698555)
+2026-08-14 01:02:49 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 35.83 (1589818284 / 4437698555)
+2026-08-14 01:02:51 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 33.88 (1503647619 / 4437698555)
+2026-08-14 01:02:51 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 36.25 (1608692652 / 4437698555)
+2026-08-14 01:02:53 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 34.33 (1523570563 / 4437698555)
+2026-08-14 01:02:53 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 36.72 (1629664172 / 4437698555)
+2026-08-14 01:02:55 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 36.58 (1623225313 / 4437698555)
+2026-08-14 01:02:55 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 38.87 (1725124618 / 4437698555)
+2026-08-14 01:02:57 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 39.98 (1774218459 / 4437698555)
+2026-08-14 01:02:57 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 43.36 (1924352260 / 4437698555)
+2026-08-14 01:02:59 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 47.08 (2089219248 / 4437698555)
+2026-08-14 01:03:00 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 46.82 (2077619707 / 4437698555)
+2026-08-14 01:03:01 - INFO - SteamCMD: [0m Update state (0x101) committing, progress: 0.00 (0 / 4437698555)
+2026-08-14 01:03:02 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 47.16 (2092653539 / 4437698555)
+2026-08-14 01:03:03 - INFO - SteamCMD: [0m Update state (0x101) committing, progress: 100.00 (4437698555 / 4437698555)
+2026-08-14 01:03:04 - INFO - SteamCMD: [0m Update state (0x81) verifying update, progress: 47.53 (2109430755 / 4437698555)
+2026-08-14 01:03:05 - INFO - SteamCMD: [0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+2026-08-14 01:03:05 - INFO - SteamCMD: [0mSuccess! App '730' fully installed.
+2026-08-14 01:03:06 - INFO - SteamCMD: [0m Update state (0x0) unknown, progress: 0.00 (0 / 0)
+2026-08-14 01:03:06 - INFO - SteamCMD: [0mError! App '730' state is 0x606 after update job.
+2026-08-14 01:03:06 - INFO - SteamCMD: [0mUnloading Steam API...[0mOK
+2026-08-14 01:03:06 - INFO - SteamCMD: [0m
+2026-08-14 01:03:06 - INFO - Verificando Metamod no gameinfo.gi...
+2026-08-14 01:03:06 - INFO - SteamCMD: [0mUnloading Steam API...[0mOK
+2026-08-14 01:03:06 - INFO - Metamod já está presente.
+2026-08-14 01:03:06 - INFO - Validando server.cfg e RCON...
+2026-08-14 01:03:06 - INFO - server.cfg já contém a RCON correta.
+2026-08-14 01:03:06 - INFO - === ATUALIZAÇÃO CONCLUÍDA COM SUCESSO ===
+2026-08-14 01:03:06 - INFO - SteamCMD: [0m
+2026-08-14 01:03:06 - INFO - Verificando Metamod no gameinfo.gi...
+2026-08-14 01:03:06 - INFO - Metamod já está presente.
+2026-08-14 01:03:06 - INFO - Validando server.cfg e RCON...
+2026-08-14 01:03:06 - INFO - server.cfg já contém a RCON correta.
+2026-08-14 01:03:06 - INFO - === ATUALIZAÇÃO CONCLUÍDA COM SUCESSO ===
 
---- SERVIDOR DESLIGADO EM 2026-07-16 20:57:06 ---
-07/16 20:50:24 [Server]       ct_arms models/weapons/ct_arms_gign.vmdl
-07/16 20:50:24 [Server]       t_arms models/weapons/t_arms.vmdl
-07/16 20:50:24 [Server]       ct_models {
-07/16 20:50:24 [Server]          ctm_gign
-07/16 20:50:24 [Server]          ctm_gign_variantA
-07/16 20:50:24 [Server]          ctm_gign_variantB
-07/16 20:50:24 [Server]          ctm_gign_variantC
-07/16 20:50:24 [Server]          ctm_gign_variantD
-07/16 20:50:24 [Server]       }
-07/16 20:50:24 [Server]       t_models {
-07/16 20:50:24 [Server]          tm_leet_variantA
-07/16 20:50:24 [Server]          tm_leet_variantB
-07/16 20:50:24 [Server]          tm_leet_variantC
-07/16 20:50:24 [Server]          tm_leet_variantD
-07/16 20:50:24 [Server]          tm_leet_variantE
-07/16 20:50:24 [Server]       }
-07/16 20:50:24 [Server]     }
-07/16 20:50:24 [Server]   }
-07/16 20:50:24 [Server] CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
-07/16 20:50:24 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
-07/16 20:50:24 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
-07/16 20:50:24 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
-07/16 20:50:24 [WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 50.987868ms
-07/16 20:50:24 [ResourceSystem] Failed loading resource "maps/prefabs/misc/terrorist_team_intro_variant2/world_visibility.vvis_c" (ERROR_FILEOPEN: File not found)
-07/16 20:50:24 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
-07/16 20:50:24 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
-07/16 20:50:24 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
-07/16 20:50:24 [Server] CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
-07/16 20:50:24 [Server] SV:  IGameSystem::LoopActivateAllSystems {
-07/16 20:50:24 [Host] HO:  IGameSystem::LoopActivateAllSystems {
-07/16 20:50:24 [Host] HO:  } IGameSystem::LoopActivateAllSystems done
-07/16 20:50:24 [Server] SV:  } IGameSystem::LoopActivateAllSystems done
-07/16 20:50:24 [Server] Created physics for de_anubis
-07/16 20:50:24 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+--- SERVIDOR DESLIGADO EM 2026-08-14 01:13:28 ---
+08/14 01:03:54 [Server] SV:  VAC secure mode is activated.
+08/14 01:03:54 [SteamNetSockets] AuthStatus (steamid:90290848688454662):  OK  (OK)
+08/14 01:03:54 [SteamNetSockets] Certificate expires in 47h59m at 1786853033 (current time 1786680234), will renew in 45h59m
+08/14 01:03:54 GC Connection established for server version 2000884, instance idx 1
+08/14 01:03:54 [STARTUP] {40.398} activated session on GC
+08/14 01:03:57 [ServerLog] rcon from "192.168.100.173:52738": command "css_plugins list"
+08/14 01:04:02 [ServerLog] rcon from "192.168.100.173:52752": command "css_admins"
+[AdminControlPlugin] ERROR removing expired admins: Access denied for user 'root'@'localhost' (using password: YES)
+[AdminControlPlugin] ERROR generating admins.json: Access denied for user 'root'@'localhost' (using password: YES)
+[01:04:06.168] CSSharp: Native 5d4ee1c2 was invoked on a non-main thread
+08/14 01:04:06 [ServerLog] rcon from "192.168.100.173:52756": command "css_reload_admins"
+08/14 01:04:13 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
+08/14 01:04:13 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
+08/14 01:04:13 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
+08/14 01:04:13 [WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 56.727338ms
+08/14 01:04:13 [Server] SV:  Spawn Server: de_anubis
+08/14 01:04:13 [Server] CSource2Server::ApplyGameSettings game settings payload received:
+08/14 01:04:13 [Server]   ::ExecGameTypeCfg {
+08/14 01:04:13 [Server]     map {
+08/14 01:04:13 [Server]       mapname de_anubis
+08/14 01:04:13 [Server]     }
+08/14 01:04:13 [Server]     launchoptions {
+08/14 01:04:13 [Server]       levelname de_anubis
+08/14 01:04:13 [Server]       mode dedicated
+08/14 01:04:13 [Server]       loadmap int( 1 = 0x1 )
+08/14 01:04:13 [Server]       changelevel int( 0 = 0x0 )
+08/14 01:04:13 [Server]       map de_anubis
+08/14 01:04:13 [Server]       mapgroup 
+08/14 01:04:13 [Server]       requires_attr 
+08/14 01:04:13 [Server]       requires_attr_value int( -1 = 0xFFFFFFFF )
+08/14 01:04:13 [Server]       requires_attr_reward 
+08/14 01:04:13 [Server]       reward_drop_list int( -1 = 0xFFFFFFFF )
+08/14 01:04:13 [Server]       numSlots int( 10 = 0xA )
+08/14 01:04:13 [Server]       c_game_type int( 0 = 0x0 )
+08/14 01:04:13 [Server]       c_game_mode int( 1 = 0x1 )
+08/14 01:04:13 [Server]       default_game_type int( 0 = 0x0 )
+08/14 01:04:13 [Server]       default_game_mode int( 0 = 0x0 )
+08/14 01:04:13 [Server]       ct_arms models/weapons/ct_arms_gign.vmdl
+08/14 01:04:13 [Server]       t_arms models/weapons/t_arms.vmdl
+08/14 01:04:13 [Server]       ct_models {
+08/14 01:04:13 [Server]          ctm_gign
+08/14 01:04:13 [Server]          ctm_gign_variantA
+08/14 01:04:13 [Server]          ctm_gign_variantB
+08/14 01:04:13 [Server]          ctm_gign_variantC
+08/14 01:04:13 [Server]          ctm_gign_variantD
+08/14 01:04:13 [Server]       }
+08/14 01:04:13 [Server]       t_models {
+08/14 01:04:13 [Server]          tm_leet_variantA
+08/14 01:04:13 [Server]          tm_leet_variantB
+08/14 01:04:13 [Server]          tm_leet_variantC
+08/14 01:04:13 [Server]          tm_leet_variantD
+08/14 01:04:13 [Server]          tm_leet_variantE
+08/14 01:04:13 [Server]       }
+08/14 01:04:13 [Server]     }
+08/14 01:04:13 [Server]   }
+08/14 01:04:13 [Server] CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
+08/14 01:04:14 [ServerLog] rcon from "192.168.100.173:50010": command "css_admins"
+08/14 01:04:14 [ResourceSystem] Failed loading resource "maps/prefabs/misc/terrorist_team_intro_variant2/world_visibility.vvis_c" (ERROR_FILEOPEN: File not found)
+08/14 01:04:14 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
+08/14 01:04:14 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
+08/14 01:04:14 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
+08/14 01:04:14 [Server] CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
+08/14 01:04:14 [Server] SV:  IGameSystem::LoopActivateAllSystems {
+08/14 01:04:14 [Host] HO:  IGameSystem::LoopActivateAllSystems {
+08/14 01:04:14 [Host] HO:  } IGameSystem::LoopActivateAllSystems done
+08/14 01:04:14 [Server] SV:  } IGameSystem::LoopActivateAllSystems done
+08/14 01:04:14 [Server] Created physics for de_anubis
+08/14 01:04:14 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
   used during construction differ from defaults. Please re-export the map.
-07/16 20:50:24 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+08/14 01:04:14 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
   used during construction differ from defaults. Please re-export the map.
-07/16 20:50:24 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+08/14 01:04:14 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
   used during construction differ from defaults. Please re-export the map.
-07/16 20:50:24 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+08/14 01:04:14 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
   used during construction differ from defaults. Please re-export the map.
-07/16 20:50:24 [Server] SV:  64 player server started
-07/16 20:50:24 [Server] CSource2Server::GameServerSteamAPIActivated()
-07/16 20:50:24 ClientPutInServer create new player controller [Lieutenant]
-07/16 20:50:24 [Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
-07/16 20:50:24 [Server] [Lieutenant] cl_interp_ratio='', LerpTime=0
-07/16 20:50:24 "Lieutenant<0><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 2 willSwitch 0, 1.30 
-07/16 20:50:24 ClientPutInServer create new player controller [Bank]
-07/16 20:50:24 [Server] [Bank] cl_interp_ratio='', LerpTime=0
-07/16 20:50:24 "Bank<1><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 3 willSwitch 0, 1.30 
-07/16 20:50:24 [HostStateManager] Host activate: Loading (de_anubis)
-07/16 20:50:24 "Lieutenant<0><BOT><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 1.31 
-07/16 20:50:24 "Bank<1><BOT><CT>" OnPreResetRound => CTMDBG, team 3  will switch 0 1.31 
-07/16 20:50:24 [CS2BombDamage] [Server] Unpacked damage data for 2 bomb sites (149554 values) on de_anubis.
-07/16 20:50:24 1.312500 Long frame (WarmupPeriod): 52.30ms elapsed, 51.86ms sim time, 1 ticks, 84..84.
-[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
-07/16 20:50:27 [Server] SV:  Connection to Steam servers successful.
-07/16 20:50:27 [Server] SV:  ServerSteamID=[A:1:3272968192:50548] (90289097827256320).
-07/16 20:50:27 [STARTUP] {5.854} logged on to Steam
-07/16 20:50:27 [SteamNetSockets] Gameserver logged on to Steam, assigned identity steamid:90289097827256320
-07/16 20:50:27 [SteamNetSockets] AuthStatus (steamid:90289097827256320):  Attempting  (Requesting cert)
-07/16 20:50:27 [SteamNetSockets] Set SteamNetworkingSockets P2P_STUN_ServerList to '155.133.226.75:3478' as per SteamNetworkingSocketsSerialized
-07/16 20:50:28 [Server] SV:  VAC secure mode is activated.
-07/16 20:50:28 GC Connection established for server version 2000876, instance idx 1
-07/16 20:50:28 [STARTUP] {6.512} activated session on GC
-07/16 20:50:28 [SteamNetSockets] AuthStatus (steamid:90289097827256320):  OK  (OK)
-07/16 20:50:28 [SteamNetSockets] Certificate expires in 48h00m at 1784418627 (current time 1784245827), will renew in 46h00m
-07/16 20:51:01 autokick is disabled for Lieutenant
-07/16 20:51:01 [ServerLog] rcon from "192.168.100.173:35762": command "status"
-07/16 20:51:01 Server:  Running [0.0.0.0:27015]
-07/16 20:51:01 Client:  Disconnected
-07/16 20:51:01 [EngineServiceManager] ----- Status -----
-07/16 20:51:01 [EngineServiceManager] @ Current  :  game
-07/16 20:51:01 [Server] source   : console
-07/16 20:51:01 [Server] hostname : [CS2]ASTRAL SERVER SKINS | KNIFE | WS | VIPNIGHT | RANKED
-07/16 20:51:01 [Server] spawn    : 1
-07/16 20:51:01 [Server] version  : 1.41.7.1/14171 10847 secure  public
-07/16 20:51:01 [Server] steamid  : [A:1:3272968192:50548] (90289097827256320)
-07/16 20:51:01 [Server] udp/ip   : 0.0.0.0:27015 (public 45.190.220.224:27015)
-07/16 20:51:01 [Server] os/type  : Linux dedicated
-07/16 20:51:01 [Server] players  : 0 humans, 2 bots (0 max) (not hibernating) (unreserved)
-07/16 20:51:01 [Server] ---------spawngroups----
-07/16 20:51:01 [Server] loaded spawngroup(  1)  : SV:  [1: de_anubis | main lump | mapload]
-07/16 20:51:01 [Server] loaded spawngroup(  2)  : SV:  [2: prefabs/misc/terrorist_team_intro | main lump | mapload | point_prefab]
-07/16 20:51:01 [Server] loaded spawngroup(  3)  : SV:  [3: prefabs/misc/team_select | main lump | mapload | point_prefab]
-07/16 20:51:01 [Server] loaded spawngroup(  4)  : SV:  [4: prefabs/misc/end_of_match | main lump | mapload | point_prefab]
-07/16 20:51:01 [Server] loaded spawngroup(  5)  : SV:  [5: prefabs/misc/counterterrorist_team_intro_variant2 | main lump | mapload | point_prefab]
-07/16 20:51:01 [Server] loaded spawngroup(  6)  : SV:  [6: prefabs/misc/terrorist_team_intro_variant2 | main lump | mapload | point_prefab]
-07/16 20:51:01 [Server] loaded spawngroup(  7)  : SV:  [7: prefabs/misc/counterterrorist_team_intro | main lump | mapload | point_prefab]
-07/16 20:51:01 [Server] loaded spawngroup(  8)  : SV:  [8: maps/prefabs/de_anubis/de_anubis_skybox | main lump | mapload | point_prefab]
-07/16 20:51:01 [Server] ---------players--------
-07/16 20:51:01 [Server]   id     time ping loss      state   rate adr name
-07/16 20:51:01 [Server]    0      BOT    0    0     active      0 'Lieutenant'
-07/16 20:51:01 [Server]    1      BOT    0    0     active      0 'Bank'
-07/16 20:51:01 [Server] #end
-07/16 20:51:13 autokick is disabled for Lieutenant
-07/16 20:51:13 [ServerLog] rcon from "192.168.100.173:40098": command "meta lista"
-07/16 20:51:20 autokick is disabled for Lieutenant
-07/16 20:51:20 [ServerLog] rcon from "192.168.100.173:48436": command "meta list"
-07/16 20:51:37 74.046875 Long frame (WarmupPeriod): 19.41ms elapsed, 0.89ms sim time, 1 ticks, 4739..4739.
+08/14 01:04:14 [Server] SV:  64 player server started
+08/14 01:04:14 [Server] SV:  addon='3230015783,3163629484,3244596709,3241525034,3168265293,3294889768'
+08/14 01:04:14 [MultiAddonManager] Steam API Activated
+08/14 01:04:14 [MultiAddonManager] Refreshing addons (3230015783,3163629484,3244596709,3241525034,3168265293,3294889768)
+08/14 01:04:14 [MultiAddonManager] MountAddon: Addon 3230015783 is already mounted
+08/14 01:04:14 [MultiAddonManager] MountAddon: Addon 3163629484 is already mounted
+08/14 01:04:14 [MultiAddonManager] MountAddon: Addon 3244596709 is already mounted
+08/14 01:04:14 [MultiAddonManager] MountAddon: Addon 3241525034 is already mounted
+08/14 01:04:14 [MultiAddonManager] MountAddon: Addon 3168265293 is already mounted
+08/14 01:04:14 [MultiAddonManager] MountAddon: Addon 3294889768 is already mounted
+08/14 01:04:14 [Server] CSource2Server::GameServerSteamAPIActivated()
+08/14 01:04:14 ClientPutInServer create new player controller [Crasswater]
+08/14 01:04:14 [Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
+08/14 01:04:14 [Server] [Crasswater] cl_interp_ratio='', LerpTime=0
+08/14 01:04:14 "Crasswater<0><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 2 willSwitch 0, 1.55 
+08/14 01:04:14 ClientPutInServer create new player controller [Lieutenant]
+08/14 01:04:14 [Server] [Lieutenant] cl_interp_ratio='', LerpTime=0
+08/14 01:04:14 "Lieutenant<1><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 3 willSwitch 0, 1.55 
+08/14 01:04:14 [HostStateManager] Host activate: Loading (de_anubis)
+08/14 01:04:15 [CS2BombDamage] [Server] Unpacked damage data for 2 bomb sites (149554 values) on de_anubis.
+08/14 01:04:15 1.718750 Long frame (TerminateRound): 42.98ms elapsed, 42.43ms sim time, 1 ticks, 110..110.
+08/14 01:06:06 113.140625 UNEXPECTED LONG FRAME DETECTED: 19.34ms elapsed, 0.12ms sim time, 1 ticks, 7241..7241.
+[AdminControlPlugin] ERROR removing expired admins: Access denied for user 'root'@'localhost' (using password: YES)
+08/14 01:11:26 433.078125 UNEXPECTED LONG FRAME DETECTED: 19.39ms elapsed, 0.18ms sim time, 1 ticks, 27717..27717.
+08/14 01:11:41 448.140625 UNEXPECTED LONG FRAME DETECTED: 19.81ms elapsed, 0.13ms sim time, 1 ticks, 28681..28681.
 
 ----------------------------------------------------
-( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ ) (Server Desligado)  2026-07-16 20:57:06 ( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ )
+( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ ) (Server Desligado)  2026-08-14 01:13:28 ( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ )
 ▬▬▬.◙.▬▬▬
 ═▂▄▄▓▄▄▂
 ◢◤ █▀🐒▀████▄▄▄▄◢◤
 █▄ █ー ███▀▀▀▀▀▀▀╬
 ◥█████◤
 ══╩══╩═
---- SERVIDOR DESLIGADO EM 2026-07-16 21:13:02 ---
-07/16 21:07:35 [Server]          ctm_gign
-07/16 21:07:35 [Server]          ctm_gign_variantA
-07/16 21:07:35 [Server]          ctm_gign_variantB
-07/16 21:07:35 [Server]          ctm_gign_variantC
-07/16 21:07:35 [Server]          ctm_gign_variantD
-07/16 21:07:35 [Server]       }
-07/16 21:07:35 [Server]       t_models {
-07/16 21:07:35 [Server]          tm_leet_variantA
-07/16 21:07:35 [Server]          tm_leet_variantB
-07/16 21:07:35 [Server]          tm_leet_variantC
-07/16 21:07:35 [Server]          tm_leet_variantD
-07/16 21:07:35 [Server]          tm_leet_variantE
-07/16 21:07:35 [Server]       }
-07/16 21:07:35 [Server]     }
-07/16 21:07:35 [Server]   }
-07/16 21:07:35 [SteamNetSockets] Got SDR network config.  Loaded revision 1783546117 OK
-07/16 21:07:35 [SteamNetSockets] SDR RelayNetworkStatus:  avail=Not Attempted  config=OK  anyrelay=Not Attempted   (No need for SDR client network access)
-07/16 21:07:36 [Server] CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
-07/16 21:07:36 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
-07/16 21:07:36 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
-07/16 21:07:36 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
-07/16 21:07:36 [WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 55.184149ms
-07/16 21:07:36 [ResourceSystem] Failed loading resource "maps/prefabs/misc/terrorist_team_intro_variant2/world_visibility.vvis_c" (ERROR_FILEOPEN: File not found)
-07/16 21:07:36 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
-07/16 21:07:36 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
-07/16 21:07:36 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
-07/16 21:07:36 [Server] CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
-07/16 21:07:36 [Server] SV:  IGameSystem::LoopActivateAllSystems {
-07/16 21:07:36 [Host] HO:  IGameSystem::LoopActivateAllSystems {
-07/16 21:07:36 [Host] HO:  } IGameSystem::LoopActivateAllSystems done
-07/16 21:07:36 [Server] SV:  } IGameSystem::LoopActivateAllSystems done
-07/16 21:07:36 [Server] Created physics for de_anubis
-07/16 21:07:36 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+--- SERVIDOR DESLIGADO EM 2026-08-14 01:13:35 ---
+08/14 01:04:13 [Server]          tm_leet_variantA
+08/14 01:04:13 [Server]          tm_leet_variantB
+08/14 01:04:13 [Server]          tm_leet_variantC
+08/14 01:04:13 [Server]          tm_leet_variantD
+08/14 01:04:13 [Server]          tm_leet_variantE
+08/14 01:04:13 [Server]       }
+08/14 01:04:13 [Server]     }
+08/14 01:04:13 [Server]   }
+08/14 01:04:13 [Server] CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
+08/14 01:04:14 [ServerLog] rcon from "192.168.100.173:50010": command "css_admins"
+08/14 01:04:14 [ResourceSystem] Failed loading resource "maps/prefabs/misc/terrorist_team_intro_variant2/world_visibility.vvis_c" (ERROR_FILEOPEN: File not found)
+08/14 01:04:14 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
+08/14 01:04:14 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
+08/14 01:04:14 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
+08/14 01:04:14 [Server] CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
+08/14 01:04:14 [Server] SV:  IGameSystem::LoopActivateAllSystems {
+08/14 01:04:14 [Host] HO:  IGameSystem::LoopActivateAllSystems {
+08/14 01:04:14 [Host] HO:  } IGameSystem::LoopActivateAllSystems done
+08/14 01:04:14 [Server] SV:  } IGameSystem::LoopActivateAllSystems done
+08/14 01:04:14 [Server] Created physics for de_anubis
+08/14 01:04:14 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
   used during construction differ from defaults. Please re-export the map.
-07/16 21:07:36 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+08/14 01:04:14 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
   used during construction differ from defaults. Please re-export the map.
-07/16 21:07:36 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+08/14 01:04:14 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
   used during construction differ from defaults. Please re-export the map.
-07/16 21:07:36 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+08/14 01:04:14 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
   used during construction differ from defaults. Please re-export the map.
-07/16 21:07:36 [Server] SV:  64 player server started
-07/16 21:07:36 [Server] CSource2Server::GameServerSteamAPIActivated()
-07/16 21:07:36 ClientPutInServer create new player controller [Enforcer]
-07/16 21:07:36 [Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
-07/16 21:07:36 [Server] [Enforcer] cl_interp_ratio='', LerpTime=0
-07/16 21:07:36 "Enforcer<0><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 2 willSwitch 0, 1.25 
-07/16 21:07:36 ClientPutInServer create new player controller [Cavalry]
-07/16 21:07:36 [Server] [Cavalry] cl_interp_ratio='', LerpTime=0
-07/16 21:07:36 "Cavalry<1><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 3 willSwitch 0, 1.25 
-07/16 21:07:36 [HostStateManager] Host activate: Loading (de_anubis)
-07/16 21:07:36 "Enforcer<0><BOT><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 1.27 
-07/16 21:07:36 "Cavalry<1><BOT><CT>" OnPreResetRound => CTMDBG, team 3  will switch 0 1.27 
-07/16 21:07:36 [CS2BombDamage] [Server] Unpacked damage data for 2 bomb sites (149554 values) on de_anubis.
-07/16 21:07:36 1.265625 Long frame (WarmupPeriod): 41.05ms elapsed, 44.41ms sim time, 1 ticks, 81..81.
+08/14 01:04:14 [Server] SV:  64 player server started
+08/14 01:04:14 [Server] SV:  addon='3230015783,3163629484,3244596709,3241525034,3168265293,3294889768'
+08/14 01:04:14 [MultiAddonManager] Steam API Activated
+08/14 01:04:14 [MultiAddonManager] Refreshing addons (3230015783,3163629484,3244596709,3241525034,3168265293,3294889768)
+08/14 01:04:14 [MultiAddonManager] MountAddon: Addon 3230015783 is already mounted
+08/14 01:04:14 [MultiAddonManager] MountAddon: Addon 3163629484 is already mounted
+08/14 01:04:14 [MultiAddonManager] MountAddon: Addon 3244596709 is already mounted
+08/14 01:04:14 [MultiAddonManager] MountAddon: Addon 3241525034 is already mounted
+08/14 01:04:14 [MultiAddonManager] MountAddon: Addon 3168265293 is already mounted
+08/14 01:04:14 [MultiAddonManager] MountAddon: Addon 3294889768 is already mounted
+08/14 01:04:14 [Server] CSource2Server::GameServerSteamAPIActivated()
+08/14 01:04:14 ClientPutInServer create new player controller [Crasswater]
+08/14 01:04:14 [Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
+08/14 01:04:14 [Server] [Crasswater] cl_interp_ratio='', LerpTime=0
+08/14 01:04:14 "Crasswater<0><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 2 willSwitch 0, 1.55 
+08/14 01:04:14 ClientPutInServer create new player controller [Lieutenant]
+08/14 01:04:14 [Server] [Lieutenant] cl_interp_ratio='', LerpTime=0
+08/14 01:04:14 "Lieutenant<1><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 3 willSwitch 0, 1.55 
+08/14 01:04:14 [HostStateManager] Host activate: Loading (de_anubis)
+08/14 01:04:15 [CS2BombDamage] [Server] Unpacked damage data for 2 bomb sites (149554 values) on de_anubis.
+08/14 01:04:15 1.718750 Long frame (TerminateRound): 42.98ms elapsed, 42.43ms sim time, 1 ticks, 110..110.
+08/14 01:06:06 113.140625 UNEXPECTED LONG FRAME DETECTED: 19.34ms elapsed, 0.12ms sim time, 1 ticks, 7241..7241.
+[AdminControlPlugin] ERROR removing expired admins: Access denied for user 'root'@'localhost' (using password: YES)
+08/14 01:11:26 433.078125 UNEXPECTED LONG FRAME DETECTED: 19.39ms elapsed, 0.18ms sim time, 1 ticks, 27717..27717.
+08/14 01:11:41 448.140625 UNEXPECTED LONG FRAME DETECTED: 19.81ms elapsed, 0.13ms sim time, 1 ticks, 28681..28681.
+08/14 01:13:28 [EngineServiceManager] Server asked to sleep for 14.998ms, but plat time advanced by 11.515ms.  (We woke up 3.484ms early)
+08/14 01:13:28 SIGTERM received while server hibernating.
+08/14 01:13:28 [HostStateManager] CHostStateMgr::QueueNewRequest( Quitting, 3 )
+08/14 01:13:28 [HostStateManager] HostStateRequest::Start(HSR_QUIT)
+08/14 01:13:28 [Server] SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+08/14 01:13:28 [Server] CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+08/14 01:13:28 CPlayerVoiceListener::PostSpawnGroupUnload()
+08/14 01:13:28 CPlayerVoiceListener::PostSpawnGroupUnload()
+08/14 01:13:28 CPlayerVoiceListener::PostSpawnGroupUnload()
+08/14 01:13:28 CPlayerVoiceListener::PostSpawnGroupUnload()
+08/14 01:13:28 CPlayerVoiceListener::PostSpawnGroupUnload()
+08/14 01:13:28 CPlayerVoiceListener::PostSpawnGroupUnload()
+08/14 01:13:28 CPlayerVoiceListener::PostSpawnGroupUnload()
+08/14 01:13:28 CPlayerVoiceListener::PostSpawnGroupUnload()
+08/14 01:13:28 [Server] CSteam3ServerS1::ShutdownGameServer
+08/14 01:13:28 [Networking] CNetworkSystem::ShutdownGameServer
+08/14 01:13:28 [Networking] Closing 'server' UDP listen socket
+08/14 01:13:28 [Networking] Closing 'server' poll group
+08/14 01:13:28 [Networking] CNetworkSystem::CleanupDebugOutputFunction()
+IPC function call IClientUtils::GetSteamRealm took too long: 60 msec
+IPC function call IClientUGC::GetItemState took too long: 85 msec
 [S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
-07/16 21:07:38 [Server] SV:  Connection to Steam servers successful.
-07/16 21:07:38 [Server] SV:  ServerSteamID=[A:1:3572265984:50548] (90289098126554112).
-07/16 21:07:38 [STARTUP] {7.351} logged on to Steam
-07/16 21:07:38 [SteamNetSockets] Gameserver logged on to Steam, assigned identity steamid:90289098126554112
-07/16 21:07:38 [SteamNetSockets] AuthStatus (steamid:90289098126554112):  Attempting  (Requesting cert)
-07/16 21:07:38 [SteamNetSockets] Set SteamNetworkingSockets P2P_STUN_ServerList to '162.254.199.163:3478' as per SteamNetworkingSocketsSerialized
-07/16 21:07:38 [Server] SV:  VAC secure mode is activated.
-07/16 21:07:38 [SteamNetSockets] AuthStatus (steamid:90289098126554112):  OK  (OK)
-07/16 21:07:38 [SteamNetSockets] Certificate expires in 48h00m at 1784419658 (current time 1784246857), will renew in 46h00m
-07/16 21:07:38 GC Connection established for server version 2000876, instance idx 1
-07/16 21:07:38 [STARTUP] {7.790} activated session on GC
-07/16 21:07:41 6.171875 Long frame (WarmupPeriod): 19.26ms elapsed, 1.22ms sim time, 1 ticks, 395..395.
-07/16 21:07:58 autokick is disabled for Enforcer
-07/16 21:07:58 [ServerLog] rcon from "192.168.100.173:57208": command "status"
-07/16 21:07:58 Server:  Running [0.0.0.0:27015]
-07/16 21:07:58 Client:  Disconnected
-07/16 21:07:58 [EngineServiceManager] ----- Status -----
-07/16 21:07:58 [EngineServiceManager] @ Current  :  game
-07/16 21:07:58 [Server] source   : console
-07/16 21:07:58 [Server] hostname : [CS2]ASTRAL SERVER SKINS | KNIFE | WS | VIPNIGHT | RANKED
-07/16 21:07:58 [Server] spawn    : 1
-07/16 21:07:58 [Server] version  : 1.41.7.1/14171 10847 secure  public
-07/16 21:07:58 [Server] steamid  : [A:1:3572265984:50548] (90289098126554112)
-07/16 21:07:58 [Server] udp/ip   : 0.0.0.0:27015 (public 45.190.220.224:27015)
-07/16 21:07:58 [Server] os/type  : Linux dedicated
-07/16 21:07:58 [Server] players  : 0 humans, 2 bots (0 max) (not hibernating) (unreserved)
-07/16 21:07:58 [Server] ---------spawngroups----
-07/16 21:07:58 [Server] loaded spawngroup(  1)  : SV:  [1: de_anubis | main lump | mapload]
-07/16 21:07:58 [Server] loaded spawngroup(  2)  : SV:  [2: prefabs/misc/terrorist_team_intro | main lump | mapload | point_prefab]
-07/16 21:07:58 [Server] loaded spawngroup(  3)  : SV:  [3: prefabs/misc/team_select | main lump | mapload | point_prefab]
-07/16 21:07:58 [Server] loaded spawngroup(  4)  : SV:  [4: prefabs/misc/end_of_match | main lump | mapload | point_prefab]
-07/16 21:07:58 [Server] loaded spawngroup(  5)  : SV:  [5: prefabs/misc/counterterrorist_team_intro_variant2 | main lump | mapload | point_prefab]
-07/16 21:07:58 [Server] loaded spawngroup(  6)  : SV:  [6: prefabs/misc/terrorist_team_intro_variant2 | main lump | mapload | point_prefab]
-07/16 21:07:58 [Server] loaded spawngroup(  7)  : SV:  [7: prefabs/misc/counterterrorist_team_intro | main lump | mapload | point_prefab]
-07/16 21:07:58 [Server] loaded spawngroup(  8)  : SV:  [8: maps/prefabs/de_anubis/de_anubis_skybox | main lump | mapload | point_prefab]
-07/16 21:07:58 [Server] ---------players--------
-07/16 21:07:58 [Server]   id     time ping loss      state   rate adr name
-07/16 21:07:58 [Server]    0      BOT    0    0     active      0 'Enforcer'
-07/16 21:07:58 [Server]    1      BOT    0    0     active      0 'Cavalry'
-07/16 21:07:58 [Server] #end
-07/16 21:08:04 autokick is disabled for Enforcer
-07/16 21:08:04 [ServerLog] rcon from "192.168.100.173:57222": command "meta list"
-07/16 21:11:31 236.359375 Long frame (WarmupPeriod): 19.70ms elapsed, 1.08ms sim time, 1 ticks, 15127..15127.
-07/16 21:12:05 270.625000 Long frame (WarmupPeriod): 19.48ms elapsed, 1.62ms sim time, 1 ticks, 17320..17320.
-07/16 21:12:33 298.312500 Long frame (WarmupPeriod): 20.23ms elapsed, 0.93ms sim time, 1 ticks, 19092..19092.
+08/14 01:13:30 [Server] CSource2Server::GameServerSteamAPIDeactivated()
+08/14 01:13:30 [Server] SV:  IGameSystem::LoopDeactivateAllSystems {
+08/14 01:13:30 [Host] HO:  IGameSystem::LoopDeactivateAllSystems {
+08/14 01:13:30 [Host] HO:  } IGameSystem::LoopDeactivateAllSystems done
+08/14 01:13:30 [Server] SV:  } IGameSystem::LoopDeactivateAllSystems done
+08/14 01:13:30 [stringtables] SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+08/14 01:13:30 [stringtables] CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+08/14 01:13:30 CPlayerVoiceListener::GameShutdown()
+08/14 01:13:30 [Server] SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+08/14 01:13:30 [Server] SV:  CGameRules::CGameRules destructed
+08/14 01:13:30 [HostStateManager] Host activate: Quitting
+08/14 01:13:30 Dispatching EventAppShutdown_t {
+08/14 01:13:30 Requested non-existent write path USRLOCAL!
+08/14 01:13:30 Requested non-existent write path USRLOCAL!
+08/14 01:13:30 [SplitScreen] Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+08/14 01:13:30 Requested non-existent write path USRLOCAL!
+08/14 01:13:30 Requested non-existent write path USRLOCAL!
+08/14 01:13:30 Requested non-existent write path USRLOCAL!
+08/14 01:13:30 [SplitScreen] Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+08/14 01:13:30 } Dispatched EventAppShutdown_t
+08/14 01:13:30 MainLoop returning
+08/14 01:13:30 [Server] CSharedEdictChangeInfo high water mark 284
+08/14 01:13:30 Source2Shutdown
+08/14 01:13:30 ShutdownSource2Logging
+[01:13:30.895] CSSharp: CGameSystem::Shutdown
 
 ----------------------------------------------------
-( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ ) (Server Desligado)  2026-07-16 21:13:02 ( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ )
-▬▬▬.◙.▬▬▬
-═▂▄▄▓▄▄▂
-◢◤ █▀🐒▀████▄▄▄▄◢◤
-█▄ █ー ███▀▀▀▀▀▀▀╬
-◥█████◤
-══╩══╩═
---- SERVIDOR DESLIGADO EM 2026-07-16 21:13:07 ---
-07/16 21:07:36 "Cavalry<1><BOT><CT>" OnPreResetRound => CTMDBG, team 3  will switch 0 1.27 
-07/16 21:07:36 [CS2BombDamage] [Server] Unpacked damage data for 2 bomb sites (149554 values) on de_anubis.
-07/16 21:07:36 1.265625 Long frame (WarmupPeriod): 41.05ms elapsed, 44.41ms sim time, 1 ticks, 81..81.
-[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
-07/16 21:07:38 [Server] SV:  Connection to Steam servers successful.
-07/16 21:07:38 [Server] SV:  ServerSteamID=[A:1:3572265984:50548] (90289098126554112).
-07/16 21:07:38 [STARTUP] {7.351} logged on to Steam
-07/16 21:07:38 [SteamNetSockets] Gameserver logged on to Steam, assigned identity steamid:90289098126554112
-07/16 21:07:38 [SteamNetSockets] AuthStatus (steamid:90289098126554112):  Attempting  (Requesting cert)
-07/16 21:07:38 [SteamNetSockets] Set SteamNetworkingSockets P2P_STUN_ServerList to '162.254.199.163:3478' as per SteamNetworkingSocketsSerialized
-07/16 21:07:38 [Server] SV:  VAC secure mode is activated.
-07/16 21:07:38 [SteamNetSockets] AuthStatus (steamid:90289098126554112):  OK  (OK)
-07/16 21:07:38 [SteamNetSockets] Certificate expires in 48h00m at 1784419658 (current time 1784246857), will renew in 46h00m
-07/16 21:07:38 GC Connection established for server version 2000876, instance idx 1
-07/16 21:07:38 [STARTUP] {7.790} activated session on GC
-07/16 21:07:41 6.171875 Long frame (WarmupPeriod): 19.26ms elapsed, 1.22ms sim time, 1 ticks, 395..395.
-07/16 21:07:58 autokick is disabled for Enforcer
-07/16 21:07:58 [ServerLog] rcon from "192.168.100.173:57208": command "status"
-07/16 21:07:58 Server:  Running [0.0.0.0:27015]
-07/16 21:07:58 Client:  Disconnected
-07/16 21:07:58 [EngineServiceManager] ----- Status -----
-07/16 21:07:58 [EngineServiceManager] @ Current  :  game
-07/16 21:07:58 [Server] source   : console
-07/16 21:07:58 [Server] hostname : [CS2]ASTRAL SERVER SKINS | KNIFE | WS | VIPNIGHT | RANKED
-07/16 21:07:58 [Server] spawn    : 1
-07/16 21:07:58 [Server] version  : 1.41.7.1/14171 10847 secure  public
-07/16 21:07:58 [Server] steamid  : [A:1:3572265984:50548] (90289098126554112)
-07/16 21:07:58 [Server] udp/ip   : 0.0.0.0:27015 (public 45.190.220.224:27015)
-07/16 21:07:58 [Server] os/type  : Linux dedicated
-07/16 21:07:58 [Server] players  : 0 humans, 2 bots (0 max) (not hibernating) (unreserved)
-07/16 21:07:58 [Server] ---------spawngroups----
-07/16 21:07:58 [Server] loaded spawngroup(  1)  : SV:  [1: de_anubis | main lump | mapload]
-07/16 21:07:58 [Server] loaded spawngroup(  2)  : SV:  [2: prefabs/misc/terrorist_team_intro | main lump | mapload | point_prefab]
-07/16 21:07:58 [Server] loaded spawngroup(  3)  : SV:  [3: prefabs/misc/team_select | main lump | mapload | point_prefab]
-07/16 21:07:58 [Server] loaded spawngroup(  4)  : SV:  [4: prefabs/misc/end_of_match | main lump | mapload | point_prefab]
-07/16 21:07:58 [Server] loaded spawngroup(  5)  : SV:  [5: prefabs/misc/counterterrorist_team_intro_variant2 | main lump | mapload | point_prefab]
-07/16 21:07:58 [Server] loaded spawngroup(  6)  : SV:  [6: prefabs/misc/terrorist_team_intro_variant2 | main lump | mapload | point_prefab]
-07/16 21:07:58 [Server] loaded spawngroup(  7)  : SV:  [7: prefabs/misc/counterterrorist_team_intro | main lump | mapload | point_prefab]
-07/16 21:07:58 [Server] loaded spawngroup(  8)  : SV:  [8: maps/prefabs/de_anubis/de_anubis_skybox | main lump | mapload | point_prefab]
-07/16 21:07:58 [Server] ---------players--------
-07/16 21:07:58 [Server]   id     time ping loss      state   rate adr name
-07/16 21:07:58 [Server]    0      BOT    0    0     active      0 'Enforcer'
-07/16 21:07:58 [Server]    1      BOT    0    0     active      0 'Cavalry'
-07/16 21:07:58 [Server] #end
-07/16 21:08:04 autokick is disabled for Enforcer
-07/16 21:08:04 [ServerLog] rcon from "192.168.100.173:57222": command "meta list"
-07/16 21:11:31 236.359375 Long frame (WarmupPeriod): 19.70ms elapsed, 1.08ms sim time, 1 ticks, 15127..15127.
-07/16 21:12:05 270.625000 Long frame (WarmupPeriod): 19.48ms elapsed, 1.62ms sim time, 1 ticks, 17320..17320.
-07/16 21:12:33 298.312500 Long frame (WarmupPeriod): 20.23ms elapsed, 0.93ms sim time, 1 ticks, 19092..19092.
-07/16 21:13:02 [EngineServiceManager] Server asked to sleep for 14.241ms, but plat time advanced by 8.502ms.  (We woke up 5.738ms early)
-07/16 21:13:02 SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
-07/16 21:13:02 [HostStateManager] CHostStateMgr::QueueNewRequest( Quitting, 3 )
-07/16 21:13:02 [HostStateManager] HostStateRequest::Start(HSR_QUIT)
-07/16 21:13:02 [Server] SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
-07/16 21:13:02 [Server] CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
-07/16 21:13:02 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:13:02 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:13:02 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:13:02 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:13:02 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:13:02 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:13:02 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:13:02 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:13:02 [Server] CSteam3ServerS1::ShutdownGameServer
-07/16 21:13:02 [Networking] CNetworkSystem::ShutdownGameServer
-07/16 21:13:02 [Networking] Closing 'server' UDP listen socket
-07/16 21:13:02 [Networking] Closing 'server' poll group
-07/16 21:13:02 [Networking] CNetworkSystem::CleanupDebugOutputFunction()
-[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
-07/16 21:13:02 [Server] CSource2Server::GameServerSteamAPIDeactivated()
-07/16 21:13:02 [Server] SV:  IGameSystem::LoopDeactivateAllSystems {
-07/16 21:13:02 [Host] HO:  IGameSystem::LoopDeactivateAllSystems {
-07/16 21:13:02 [Host] HO:  } IGameSystem::LoopDeactivateAllSystems done
-07/16 21:13:02 [Server] SV:  } IGameSystem::LoopDeactivateAllSystems done
-07/16 21:13:02 [stringtables] SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
-07/16 21:13:02 [stringtables] CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
-07/16 21:13:02 CPlayerVoiceListener::GameShutdown()
-07/16 21:13:02 [Server] SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
-07/16 21:13:02 [Server] SV:  CGameRules::CGameRules destructed
-07/16 21:13:02 [HostStateManager] Host activate: Quitting
-07/16 21:13:02 Dispatching EventAppShutdown_t {
-07/16 21:13:02 Requested non-existent write path USRLOCAL!
-07/16 21:13:02 Requested non-existent write path USRLOCAL!
-07/16 21:13:02 [SplitScreen] Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
-07/16 21:13:02 Requested non-existent write path USRLOCAL!
-07/16 21:13:02 Requested non-existent write path USRLOCAL!
-07/16 21:13:02 Requested non-existent write path USRLOCAL!
-07/16 21:13:02 [SplitScreen] Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
-07/16 21:13:02 } Dispatched EventAppShutdown_t
-07/16 21:13:02 MainLoop returning
-07/16 21:13:02 [Server] CSharedEdictChangeInfo high water mark 393
-07/16 21:13:02 Source2Shutdown
-07/16 21:13:02 ShutdownSource2Logging
-CNetworkSystem::Shutdown()
-CNetworkSystem::CloseAllSockets()
-Forgot to remove resource type manager for type vsnap!
-Forgot to remove resource type manager for type vpcf!
-Forgot to remove resource type manager for type vcss!
-Forgot to remove resource type manager for type vxml!
-Forgot to remove resource type manager for type vpost!
-
-----------------------------------------------------
-( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ ) (Server Desligado)  2026-07-16 21:13:07 ( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ )
-▬▬▬.◙.▬▬▬
-═▂▄▄▓▄▄▂
-◢◤ █▀🐒▀████▄▄▄▄◢◤
-█▄ █ー ███▀▀▀▀▀▀▀╬
-◥█████◤
-══╩══╩═
---- SERVIDOR DESLIGADO EM 2026-07-16 21:19:27 ---
-07/16 21:13:16 [Server]     }
-07/16 21:13:16 [Server]     launchoptions {
-07/16 21:13:16 [Server]       levelname de_anubis
-07/16 21:13:16 [Server]       mode dedicated
-07/16 21:13:16 [Server]       loadmap int( 1 = 0x1 )
-07/16 21:13:16 [Server]       changelevel int( 0 = 0x0 )
-07/16 21:13:16 [Server]       map de_anubis
-07/16 21:13:16 [Server]       mapgroup 
-07/16 21:13:16 [Server]       requires_attr 
-07/16 21:13:16 [Server]       requires_attr_value int( -1 = 0xFFFFFFFF )
-07/16 21:13:16 [Server]       requires_attr_reward 
-07/16 21:13:16 [Server]       reward_drop_list int( -1 = 0xFFFFFFFF )
-07/16 21:13:16 [Server]       numSlots int( 10 = 0xA )
-07/16 21:13:16 [Server]       c_game_type int( 0 = 0x0 )
-07/16 21:13:16 [Server]       c_game_mode int( 1 = 0x1 )
-07/16 21:13:16 [Server]       default_game_type int( 0 = 0x0 )
-07/16 21:13:16 [Server]       default_game_mode int( 0 = 0x0 )
-07/16 21:13:16 [Server]       ct_arms models/weapons/ct_arms_gign.vmdl
-07/16 21:13:16 [Server]       t_arms models/weapons/t_arms.vmdl
-07/16 21:13:16 [Server]       ct_models {
-07/16 21:13:16 [Server]          ctm_gign
-07/16 21:13:16 [Server]          ctm_gign_variantA
-07/16 21:13:16 [Server]          ctm_gign_variantB
-07/16 21:13:16 [Server]          ctm_gign_variantC
-07/16 21:13:16 [Server]          ctm_gign_variantD
-07/16 21:13:16 [Server]       }
-07/16 21:13:16 [Server]       t_models {
-07/16 21:13:16 [Server]          tm_leet_variantA
-07/16 21:13:16 [Server]          tm_leet_variantB
-07/16 21:13:16 [Server]          tm_leet_variantC
-07/16 21:13:16 [Server]          tm_leet_variantD
-07/16 21:13:16 [Server]          tm_leet_variantE
-07/16 21:13:16 [Server]       }
-07/16 21:13:16 [Server]     }
-07/16 21:13:16 [Server]   }
-07/16 21:13:16 [Server] CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
-07/16 21:13:17 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
-07/16 21:13:17 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
-07/16 21:13:17 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
-07/16 21:13:17 [WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 52.091608ms
-07/16 21:13:17 [ResourceSystem] Failed loading resource "maps/prefabs/misc/terrorist_team_intro_variant2/world_visibility.vvis_c" (ERROR_FILEOPEN: File not found)
-07/16 21:13:17 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
-07/16 21:13:17 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
-07/16 21:13:17 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
-07/16 21:13:17 [Server] CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
-07/16 21:13:17 [Server] SV:  IGameSystem::LoopActivateAllSystems {
-07/16 21:13:17 [Host] HO:  IGameSystem::LoopActivateAllSystems {
-07/16 21:13:17 [Host] HO:  } IGameSystem::LoopActivateAllSystems done
-07/16 21:13:17 [Server] SV:  } IGameSystem::LoopActivateAllSystems done
-07/16 21:13:17 [Server] Created physics for de_anubis
-07/16 21:13:17 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
-  used during construction differ from defaults. Please re-export the map.
-07/16 21:13:17 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
-  used during construction differ from defaults. Please re-export the map.
-07/16 21:13:17 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
-  used during construction differ from defaults. Please re-export the map.
-07/16 21:13:17 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
-  used during construction differ from defaults. Please re-export the map.
-07/16 21:13:17 [Server] SV:  64 player server started
-07/16 21:13:17 [Server] CSource2Server::GameServerSteamAPIActivated()
-07/16 21:13:17 ClientPutInServer create new player controller [Sas]
-07/16 21:13:17 [Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
-07/16 21:13:17 [Server] [Sas] cl_interp_ratio='', LerpTime=0
-07/16 21:13:17 "Sas<0><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 2 willSwitch 0, 1.27 
-07/16 21:13:17 ClientPutInServer create new player controller [Slingshot]
-07/16 21:13:17 [Server] [Slingshot] cl_interp_ratio='', LerpTime=0
-07/16 21:13:17 "Slingshot<1><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 3 willSwitch 0, 1.27 
-07/16 21:13:17 [HostStateManager] Host activate: Loading (de_anubis)
-07/16 21:13:17 "Sas<0><BOT><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 1.28 
-07/16 21:13:17 "Slingshot<1><BOT><CT>" OnPreResetRound => CTMDBG, team 3  will switch 0 1.28 
-07/16 21:13:17 [CS2BombDamage] [Server] Unpacked damage data for 2 bomb sites (149554 values) on de_anubis.
-07/16 21:13:17 1.281250 Long frame (WarmupPeriod): 42.19ms elapsed, 41.75ms sim time, 1 ticks, 82..82.
-[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
-07/16 21:13:20 [Server] SV:  Connection to Steam servers successful.
-07/16 21:13:20 [Server] SV:  ServerSteamID=[A:1:3999276032:50548] (90289098553564160).
-07/16 21:13:20 [STARTUP] {7.669} logged on to Steam
-07/16 21:13:20 [SteamNetSockets] Gameserver logged on to Steam, assigned identity steamid:90289098553564160
-07/16 21:13:20 [SteamNetSockets] AuthStatus (steamid:90289098553564160):  Attempting  (Requesting cert)
-07/16 21:13:20 [SteamNetSockets] Set SteamNetworkingSockets P2P_STUN_ServerList to '162.254.195.71:3478' as per SteamNetworkingSocketsSerialized
-07/16 21:13:20 [Server] SV:  VAC secure mode is activated.
-07/16 21:13:20 [SteamNetSockets] AuthStatus (steamid:90289098553564160):  OK  (OK)
-07/16 21:13:20 [SteamNetSockets] Certificate expires in 48h00m at 1784420000 (current time 1784247200), will renew in 46h00m
-07/16 21:13:20 GC Connection established for server version 2000876, instance idx 1
-07/16 21:13:20 [STARTUP] {8.109} activated session on GC
-07/16 21:13:45 autokick is disabled for Sas
-07/16 21:13:45 [ServerLog] rcon from "192.168.100.173:44354": command "meta list"
-07/16 21:13:48 [SV CommandQueue] 'Slingshot' took 6.9ms to execute 1 commands, backlog is 0 commands
-07/16 21:13:56 [SV CommandQueue] 'Slingshot' took 8.9ms to execute 1 commands, backlog is 0 commands
-07/16 21:15:09 autokick is disabled for Sas
-07/16 21:15:09 [ServerLog] rcon from "192.168.100.173:56998": command "css_plugins list"
-07/16 21:15:18 autokick is disabled for Sas
-07/16 21:15:18 [ServerLog] rcon from "192.168.100.173:43286": command "meta version"
-07/16 21:15:24 128.140625 Long frame (WarmupPeriod): 20.73ms elapsed, 0.90ms sim time, 1 ticks, 8201..8201.
-07/16 21:15:33 136.921875 Long frame (WarmupPeriod): 19.46ms elapsed, 1.15ms sim time, 1 ticks, 8763..8763.
-07/16 21:16:08 autokick is disabled for Sas
-07/16 21:16:08 [ServerLog] rcon from "192.168.100.173:52990": command "meta list"
-07/16 21:16:14 178.593750 Long frame (WarmupPeriod): 19.19ms elapsed, 2.82ms sim time, 1 ticks, 11430..11430.
-07/16 21:16:23 187.468750 Long frame (WarmupPeriod): 20.90ms elapsed, 1.13ms sim time, 1 ticks, 11998..11998.
-07/16 21:16:45 autokick is disabled for Sas
-07/16 21:16:45 [ServerLog] rcon from "192.168.100.173:44140": command "meta info 1"
-
-----------------------------------------------------
-( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ ) (Server Desligado)  2026-07-16 21:19:27 ( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ )
-▬▬▬.◙.▬▬▬
-═▂▄▄▓▄▄▂
-◢◤ █▀🐒▀████▄▄▄▄◢◤
-█▄ █ー ███▀▀▀▀▀▀▀╬
-◥█████◤
-══╩══╩═
---- SERVIDOR DESLIGADO EM 2026-07-16 21:24:05 ---
-07/16 21:19:33 [Server]       ct_models {
-07/16 21:19:33 [Server]          ctm_gign
-07/16 21:19:33 [Server]          ctm_gign_variantA
-07/16 21:19:33 [Server]          ctm_gign_variantB
-07/16 21:19:33 [Server]          ctm_gign_variantC
-07/16 21:19:33 [Server]          ctm_gign_variantD
-07/16 21:19:33 [Server]       }
-07/16 21:19:33 [Server]       t_models {
-07/16 21:19:33 [Server]          tm_leet_variantA
-07/16 21:19:33 [Server]          tm_leet_variantB
-07/16 21:19:33 [Server]          tm_leet_variantC
-07/16 21:19:33 [Server]          tm_leet_variantD
-07/16 21:19:33 [Server]          tm_leet_variantE
-07/16 21:19:33 [Server]       }
-07/16 21:19:33 [Server]     }
-07/16 21:19:33 [Server]   }
-07/16 21:19:33 [Server] CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
-07/16 21:19:34 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
-07/16 21:19:34 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
-07/16 21:19:34 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
-07/16 21:19:34 [WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 48.605549ms
-07/16 21:19:34 [ResourceSystem] Failed loading resource "maps/prefabs/misc/terrorist_team_intro_variant2/world_visibility.vvis_c" (ERROR_FILEOPEN: File not found)
-07/16 21:19:34 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
-07/16 21:19:34 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
-07/16 21:19:34 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
-07/16 21:19:34 [Server] CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
-07/16 21:19:34 [Server] SV:  IGameSystem::LoopActivateAllSystems {
-07/16 21:19:34 [Host] HO:  IGameSystem::LoopActivateAllSystems {
-07/16 21:19:34 [Host] HO:  } IGameSystem::LoopActivateAllSystems done
-07/16 21:19:34 [Server] SV:  } IGameSystem::LoopActivateAllSystems done
-07/16 21:19:34 [Server] Created physics for de_anubis
-07/16 21:19:34 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
-  used during construction differ from defaults. Please re-export the map.
-07/16 21:19:34 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
-  used during construction differ from defaults. Please re-export the map.
-07/16 21:19:34 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
-  used during construction differ from defaults. Please re-export the map.
-07/16 21:19:34 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
-  used during construction differ from defaults. Please re-export the map.
-07/16 21:19:34 [Server] SV:  64 player server started
-07/16 21:19:34 [Server] CSource2Server::GameServerSteamAPIActivated()
-07/16 21:19:34 ClientPutInServer create new player controller [Jaques]
-07/16 21:19:34 [Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
-07/16 21:19:34 [Server] [Jaques] cl_interp_ratio='', LerpTime=0
-07/16 21:19:34 "Jaques<0><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 2 willSwitch 0, 1.25 
-07/16 21:19:34 ClientPutInServer create new player controller [Lieutenant]
-07/16 21:19:34 [Server] [Lieutenant] cl_interp_ratio='', LerpTime=0
-07/16 21:19:34 "Lieutenant<1><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 3 willSwitch 0, 1.25 
-07/16 21:19:34 [HostStateManager] Host activate: Loading (de_anubis)
-07/16 21:19:34 "Jaques<0><BOT><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 1.27 
-07/16 21:19:34 "Lieutenant<1><BOT><CT>" OnPreResetRound => CTMDBG, team 3  will switch 0 1.27 
-07/16 21:19:34 [CS2BombDamage] [Server] Unpacked damage data for 2 bomb sites (149554 values) on de_anubis.
-07/16 21:19:34 1.265625 Long frame (WarmupPeriod): 40.69ms elapsed, 40.25ms sim time, 1 ticks, 81..81.
-[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
-07/16 21:19:35 [Server] SV:  Connection to Steam servers successful.
-07/16 21:19:35 [Server] SV:  ServerSteamID=[A:1:4001589248:50548] (90289098555877376).
-07/16 21:19:35 [STARTUP] {5.298} logged on to Steam
-07/16 21:19:35 [SteamNetSockets] Gameserver logged on to Steam, assigned identity steamid:90289098555877376
-07/16 21:19:35 [SteamNetSockets] AuthStatus (steamid:90289098555877376):  Attempting  (Requesting cert)
-07/16 21:19:35 [SteamNetSockets] Set SteamNetworkingSockets P2P_STUN_ServerList to '162.254.199.181:3478' as per SteamNetworkingSocketsSerialized
-07/16 21:19:36 [Server] SV:  VAC secure mode is activated.
-07/16 21:19:36 [SteamNetSockets] AuthStatus (steamid:90289098555877376):  OK  (OK)
-07/16 21:19:36 [SteamNetSockets] Certificate expires in 48h00m at 1784420376 (current time 1784247575), will renew in 46h00m
-07/16 21:19:36 GC Connection established for server version 2000876, instance idx 1
-07/16 21:19:36 [STARTUP] {5.740} activated session on GC
-07/16 21:19:48 autokick is disabled for Jaques
-07/16 21:19:48 [ServerLog] rcon from "192.168.100.173:57052": command "list"
-07/16 21:19:48 15.609375 Long frame (WarmupPeriod): 16.37ms elapsed, 15.95ms sim time, 1 ticks, 999..999.
-07/16 21:19:55 autokick is disabled for Jaques
-07/16 21:19:55 [ServerLog] rcon from "192.168.100.173:57722": command "status"
-07/16 21:19:55 Server:  Running [0.0.0.0:27015]
-07/16 21:19:55 Client:  Disconnected
-07/16 21:19:55 [EngineServiceManager] ----- Status -----
-07/16 21:19:55 [EngineServiceManager] @ Current  :  game
-07/16 21:19:55 [Server] source   : console
-07/16 21:19:55 [Server] hostname : [CS2]ASTRAL SERVER SKINS | KNIFE | WS | VIPNIGHT | RANKED
-07/16 21:19:55 [Server] spawn    : 1
-07/16 21:19:55 [Server] version  : 1.41.7.1/14171 10847 secure  public
-07/16 21:19:55 [Server] steamid  : [A:1:4001589248:50548] (90289098555877376)
-07/16 21:19:55 [Server] udp/ip   : 0.0.0.0:27015 (public 45.190.220.224:27015)
-07/16 21:19:55 [Server] os/type  : Linux dedicated
-07/16 21:19:55 [Server] players  : 0 humans, 2 bots (0 max) (not hibernating) (unreserved)
-07/16 21:19:55 [Server] ---------spawngroups----
-07/16 21:19:55 [Server] loaded spawngroup(  1)  : SV:  [1: de_anubis | main lump | mapload]
-07/16 21:19:55 [Server] loaded spawngroup(  2)  : SV:  [2: prefabs/misc/terrorist_team_intro | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  3)  : SV:  [3: prefabs/misc/team_select | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  4)  : SV:  [4: prefabs/misc/end_of_match | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  5)  : SV:  [5: prefabs/misc/counterterrorist_team_intro_variant2 | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  6)  : SV:  [6: prefabs/misc/terrorist_team_intro_variant2 | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  7)  : SV:  [7: prefabs/misc/counterterrorist_team_intro | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  8)  : SV:  [8: maps/prefabs/de_anubis/de_anubis_skybox | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] ---------players--------
-07/16 21:19:55 [Server]   id     time ping loss      state   rate adr name
-07/16 21:19:55 [Server]    0      BOT    0    0     active      0 'Jaques'
-07/16 21:19:55 [Server]    1      BOT    0    0     active      0 'Lieutenant'
-07/16 21:19:55 [Server] #end
-07/16 21:20:08 35.234375 Long frame (WarmupPeriod): 21.78ms elapsed, 21.42ms sim time, 1 ticks, 2255..2255.
-07/16 21:21:41 autokick is disabled for Jaques
-07/16 21:21:41 [ServerLog] rcon from "192.168.100.173:50460": command "meta list"
-07/16 21:22:35 182.187500 Long frame (WarmupPeriod): 19.40ms elapsed, 0.67ms sim time, 1 ticks, 11660..11660.
-
-----------------------------------------------------
-( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ ) (Server Desligado)  2026-07-16 21:24:05 ( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ )
-▬▬▬.◙.▬▬▬
-═▂▄▄▓▄▄▂
-◢◤ █▀🐒▀████▄▄▄▄◢◤
-█▄ █ー ███▀▀▀▀▀▀▀╬
-◥█████◤
-══╩══╩═
---- SERVIDOR DESLIGADO EM 2026-07-16 21:29:26 ---
-07/16 21:19:34 [CS2BombDamage] [Server] Unpacked damage data for 2 bomb sites (149554 values) on de_anubis.
-07/16 21:19:34 1.265625 Long frame (WarmupPeriod): 40.69ms elapsed, 40.25ms sim time, 1 ticks, 81..81.
-[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
-07/16 21:19:35 [Server] SV:  Connection to Steam servers successful.
-07/16 21:19:35 [Server] SV:  ServerSteamID=[A:1:4001589248:50548] (90289098555877376).
-07/16 21:19:35 [STARTUP] {5.298} logged on to Steam
-07/16 21:19:35 [SteamNetSockets] Gameserver logged on to Steam, assigned identity steamid:90289098555877376
-07/16 21:19:35 [SteamNetSockets] AuthStatus (steamid:90289098555877376):  Attempting  (Requesting cert)
-07/16 21:19:35 [SteamNetSockets] Set SteamNetworkingSockets P2P_STUN_ServerList to '162.254.199.181:3478' as per SteamNetworkingSocketsSerialized
-07/16 21:19:36 [Server] SV:  VAC secure mode is activated.
-07/16 21:19:36 [SteamNetSockets] AuthStatus (steamid:90289098555877376):  OK  (OK)
-07/16 21:19:36 [SteamNetSockets] Certificate expires in 48h00m at 1784420376 (current time 1784247575), will renew in 46h00m
-07/16 21:19:36 GC Connection established for server version 2000876, instance idx 1
-07/16 21:19:36 [STARTUP] {5.740} activated session on GC
-07/16 21:19:48 autokick is disabled for Jaques
-07/16 21:19:48 [ServerLog] rcon from "192.168.100.173:57052": command "list"
-07/16 21:19:48 15.609375 Long frame (WarmupPeriod): 16.37ms elapsed, 15.95ms sim time, 1 ticks, 999..999.
-07/16 21:19:55 autokick is disabled for Jaques
-07/16 21:19:55 [ServerLog] rcon from "192.168.100.173:57722": command "status"
-07/16 21:19:55 Server:  Running [0.0.0.0:27015]
-07/16 21:19:55 Client:  Disconnected
-07/16 21:19:55 [EngineServiceManager] ----- Status -----
-07/16 21:19:55 [EngineServiceManager] @ Current  :  game
-07/16 21:19:55 [Server] source   : console
-07/16 21:19:55 [Server] hostname : [CS2]ASTRAL SERVER SKINS | KNIFE | WS | VIPNIGHT | RANKED
-07/16 21:19:55 [Server] spawn    : 1
-07/16 21:19:55 [Server] version  : 1.41.7.1/14171 10847 secure  public
-07/16 21:19:55 [Server] steamid  : [A:1:4001589248:50548] (90289098555877376)
-07/16 21:19:55 [Server] udp/ip   : 0.0.0.0:27015 (public 45.190.220.224:27015)
-07/16 21:19:55 [Server] os/type  : Linux dedicated
-07/16 21:19:55 [Server] players  : 0 humans, 2 bots (0 max) (not hibernating) (unreserved)
-07/16 21:19:55 [Server] ---------spawngroups----
-07/16 21:19:55 [Server] loaded spawngroup(  1)  : SV:  [1: de_anubis | main lump | mapload]
-07/16 21:19:55 [Server] loaded spawngroup(  2)  : SV:  [2: prefabs/misc/terrorist_team_intro | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  3)  : SV:  [3: prefabs/misc/team_select | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  4)  : SV:  [4: prefabs/misc/end_of_match | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  5)  : SV:  [5: prefabs/misc/counterterrorist_team_intro_variant2 | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  6)  : SV:  [6: prefabs/misc/terrorist_team_intro_variant2 | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  7)  : SV:  [7: prefabs/misc/counterterrorist_team_intro | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  8)  : SV:  [8: maps/prefabs/de_anubis/de_anubis_skybox | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] ---------players--------
-07/16 21:19:55 [Server]   id     time ping loss      state   rate adr name
-07/16 21:19:55 [Server]    0      BOT    0    0     active      0 'Jaques'
-07/16 21:19:55 [Server]    1      BOT    0    0     active      0 'Lieutenant'
-07/16 21:19:55 [Server] #end
-07/16 21:20:08 35.234375 Long frame (WarmupPeriod): 21.78ms elapsed, 21.42ms sim time, 1 ticks, 2255..2255.
-07/16 21:21:41 autokick is disabled for Jaques
-07/16 21:21:41 [ServerLog] rcon from "192.168.100.173:50460": command "meta list"
-07/16 21:22:35 182.187500 Long frame (WarmupPeriod): 19.40ms elapsed, 0.67ms sim time, 1 ticks, 11660..11660.
-07/16 21:24:05 [EngineServiceManager] Server asked to sleep for 14.283ms, but plat time advanced by 13.733ms.  (We woke up 0.550ms early)
-07/16 21:24:05 SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
-07/16 21:24:05 [HostStateManager] CHostStateMgr::QueueNewRequest( Quitting, 3 )
-07/16 21:24:05 [HostStateManager] HostStateRequest::Start(HSR_QUIT)
-07/16 21:24:05 [Server] SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
-07/16 21:24:05 [Server] CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 [Server] CSteam3ServerS1::ShutdownGameServer
-07/16 21:24:05 [Networking] CNetworkSystem::ShutdownGameServer
-07/16 21:24:05 [Networking] Closing 'server' UDP listen socket
-07/16 21:24:05 [Networking] Closing 'server' poll group
-07/16 21:24:05 [Networking] CNetworkSystem::CleanupDebugOutputFunction()
-[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
-07/16 21:24:05 [Server] CSource2Server::GameServerSteamAPIDeactivated()
-07/16 21:24:05 [Server] SV:  IGameSystem::LoopDeactivateAllSystems {
-07/16 21:24:05 [Host] HO:  IGameSystem::LoopDeactivateAllSystems {
-07/16 21:24:05 [Host] HO:  } IGameSystem::LoopDeactivateAllSystems done
-07/16 21:24:05 [Server] SV:  } IGameSystem::LoopDeactivateAllSystems done
-07/16 21:24:05 [stringtables] SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
-07/16 21:24:05 [stringtables] CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
-07/16 21:24:05 CPlayerVoiceListener::GameShutdown()
-07/16 21:24:05 [Server] SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
-07/16 21:24:05 [Server] SV:  CGameRules::CGameRules destructed
-07/16 21:24:05 [HostStateManager] Host activate: Quitting
-07/16 21:24:05 Dispatching EventAppShutdown_t {
-07/16 21:24:05 Requested non-existent write path USRLOCAL!
-07/16 21:24:05 Requested non-existent write path USRLOCAL!
-07/16 21:24:05 [SplitScreen] Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
-07/16 21:24:05 Requested non-existent write path USRLOCAL!
-07/16 21:24:05 Requested non-existent write path USRLOCAL!
-07/16 21:24:05 Requested non-existent write path USRLOCAL!
-07/16 21:24:05 [SplitScreen] Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
-07/16 21:24:05 } Dispatched EventAppShutdown_t
-07/16 21:24:05 MainLoop returning
-07/16 21:24:05 [Server] CSharedEdictChangeInfo high water mark 393
-07/16 21:24:05 Source2Shutdown
-07/16 21:24:05 ShutdownSource2Logging
-CNetworkSystem::Shutdown()
-CNetworkSystem::CloseAllSockets()
-Forgot to remove resource type manager for type vsnap!
-Forgot to remove resource type manager for type vpcf!
-Forgot to remove resource type manager for type vcss!
-Forgot to remove resource type manager for type vxml!
-Forgot to remove resource type manager for type vpost!
-
-----------------------------------------------------
-( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ ) (Server Desligado)  2026-07-16 21:29:26 ( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ )
-▬▬▬.◙.▬▬▬
-═▂▄▄▓▄▄▂
-◢◤ █▀🐒▀████▄▄▄▄◢◤
-█▄ █ー ███▀▀▀▀▀▀▀╬
-◥█████◤
-══╩══╩═
---- SERVIDOR DESLIGADO EM 2026-07-16 21:34:44 ---
-07/16 21:19:34 [CS2BombDamage] [Server] Unpacked damage data for 2 bomb sites (149554 values) on de_anubis.
-07/16 21:19:34 1.265625 Long frame (WarmupPeriod): 40.69ms elapsed, 40.25ms sim time, 1 ticks, 81..81.
-[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
-07/16 21:19:35 [Server] SV:  Connection to Steam servers successful.
-07/16 21:19:35 [Server] SV:  ServerSteamID=[A:1:4001589248:50548] (90289098555877376).
-07/16 21:19:35 [STARTUP] {5.298} logged on to Steam
-07/16 21:19:35 [SteamNetSockets] Gameserver logged on to Steam, assigned identity steamid:90289098555877376
-07/16 21:19:35 [SteamNetSockets] AuthStatus (steamid:90289098555877376):  Attempting  (Requesting cert)
-07/16 21:19:35 [SteamNetSockets] Set SteamNetworkingSockets P2P_STUN_ServerList to '162.254.199.181:3478' as per SteamNetworkingSocketsSerialized
-07/16 21:19:36 [Server] SV:  VAC secure mode is activated.
-07/16 21:19:36 [SteamNetSockets] AuthStatus (steamid:90289098555877376):  OK  (OK)
-07/16 21:19:36 [SteamNetSockets] Certificate expires in 48h00m at 1784420376 (current time 1784247575), will renew in 46h00m
-07/16 21:19:36 GC Connection established for server version 2000876, instance idx 1
-07/16 21:19:36 [STARTUP] {5.740} activated session on GC
-07/16 21:19:48 autokick is disabled for Jaques
-07/16 21:19:48 [ServerLog] rcon from "192.168.100.173:57052": command "list"
-07/16 21:19:48 15.609375 Long frame (WarmupPeriod): 16.37ms elapsed, 15.95ms sim time, 1 ticks, 999..999.
-07/16 21:19:55 autokick is disabled for Jaques
-07/16 21:19:55 [ServerLog] rcon from "192.168.100.173:57722": command "status"
-07/16 21:19:55 Server:  Running [0.0.0.0:27015]
-07/16 21:19:55 Client:  Disconnected
-07/16 21:19:55 [EngineServiceManager] ----- Status -----
-07/16 21:19:55 [EngineServiceManager] @ Current  :  game
-07/16 21:19:55 [Server] source   : console
-07/16 21:19:55 [Server] hostname : [CS2]ASTRAL SERVER SKINS | KNIFE | WS | VIPNIGHT | RANKED
-07/16 21:19:55 [Server] spawn    : 1
-07/16 21:19:55 [Server] version  : 1.41.7.1/14171 10847 secure  public
-07/16 21:19:55 [Server] steamid  : [A:1:4001589248:50548] (90289098555877376)
-07/16 21:19:55 [Server] udp/ip   : 0.0.0.0:27015 (public 45.190.220.224:27015)
-07/16 21:19:55 [Server] os/type  : Linux dedicated
-07/16 21:19:55 [Server] players  : 0 humans, 2 bots (0 max) (not hibernating) (unreserved)
-07/16 21:19:55 [Server] ---------spawngroups----
-07/16 21:19:55 [Server] loaded spawngroup(  1)  : SV:  [1: de_anubis | main lump | mapload]
-07/16 21:19:55 [Server] loaded spawngroup(  2)  : SV:  [2: prefabs/misc/terrorist_team_intro | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  3)  : SV:  [3: prefabs/misc/team_select | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  4)  : SV:  [4: prefabs/misc/end_of_match | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  5)  : SV:  [5: prefabs/misc/counterterrorist_team_intro_variant2 | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  6)  : SV:  [6: prefabs/misc/terrorist_team_intro_variant2 | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  7)  : SV:  [7: prefabs/misc/counterterrorist_team_intro | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  8)  : SV:  [8: maps/prefabs/de_anubis/de_anubis_skybox | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] ---------players--------
-07/16 21:19:55 [Server]   id     time ping loss      state   rate adr name
-07/16 21:19:55 [Server]    0      BOT    0    0     active      0 'Jaques'
-07/16 21:19:55 [Server]    1      BOT    0    0     active      0 'Lieutenant'
-07/16 21:19:55 [Server] #end
-07/16 21:20:08 35.234375 Long frame (WarmupPeriod): 21.78ms elapsed, 21.42ms sim time, 1 ticks, 2255..2255.
-07/16 21:21:41 autokick is disabled for Jaques
-07/16 21:21:41 [ServerLog] rcon from "192.168.100.173:50460": command "meta list"
-07/16 21:22:35 182.187500 Long frame (WarmupPeriod): 19.40ms elapsed, 0.67ms sim time, 1 ticks, 11660..11660.
-07/16 21:24:05 [EngineServiceManager] Server asked to sleep for 14.283ms, but plat time advanced by 13.733ms.  (We woke up 0.550ms early)
-07/16 21:24:05 SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
-07/16 21:24:05 [HostStateManager] CHostStateMgr::QueueNewRequest( Quitting, 3 )
-07/16 21:24:05 [HostStateManager] HostStateRequest::Start(HSR_QUIT)
-07/16 21:24:05 [Server] SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
-07/16 21:24:05 [Server] CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 [Server] CSteam3ServerS1::ShutdownGameServer
-07/16 21:24:05 [Networking] CNetworkSystem::ShutdownGameServer
-07/16 21:24:05 [Networking] Closing 'server' UDP listen socket
-07/16 21:24:05 [Networking] Closing 'server' poll group
-07/16 21:24:05 [Networking] CNetworkSystem::CleanupDebugOutputFunction()
-[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
-07/16 21:24:05 [Server] CSource2Server::GameServerSteamAPIDeactivated()
-07/16 21:24:05 [Server] SV:  IGameSystem::LoopDeactivateAllSystems {
-07/16 21:24:05 [Host] HO:  IGameSystem::LoopDeactivateAllSystems {
-07/16 21:24:05 [Host] HO:  } IGameSystem::LoopDeactivateAllSystems done
-07/16 21:24:05 [Server] SV:  } IGameSystem::LoopDeactivateAllSystems done
-07/16 21:24:05 [stringtables] SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
-07/16 21:24:05 [stringtables] CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
-07/16 21:24:05 CPlayerVoiceListener::GameShutdown()
-07/16 21:24:05 [Server] SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
-07/16 21:24:05 [Server] SV:  CGameRules::CGameRules destructed
-07/16 21:24:05 [HostStateManager] Host activate: Quitting
-07/16 21:24:05 Dispatching EventAppShutdown_t {
-07/16 21:24:05 Requested non-existent write path USRLOCAL!
-07/16 21:24:05 Requested non-existent write path USRLOCAL!
-07/16 21:24:05 [SplitScreen] Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
-07/16 21:24:05 Requested non-existent write path USRLOCAL!
-07/16 21:24:05 Requested non-existent write path USRLOCAL!
-07/16 21:24:05 Requested non-existent write path USRLOCAL!
-07/16 21:24:05 [SplitScreen] Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
-07/16 21:24:05 } Dispatched EventAppShutdown_t
-07/16 21:24:05 MainLoop returning
-07/16 21:24:05 [Server] CSharedEdictChangeInfo high water mark 393
-07/16 21:24:05 Source2Shutdown
-07/16 21:24:05 ShutdownSource2Logging
-CNetworkSystem::Shutdown()
-CNetworkSystem::CloseAllSockets()
-Forgot to remove resource type manager for type vsnap!
-Forgot to remove resource type manager for type vpcf!
-Forgot to remove resource type manager for type vcss!
-Forgot to remove resource type manager for type vxml!
-Forgot to remove resource type manager for type vpost!
-
-----------------------------------------------------
-( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ ) (Server Desligado)  2026-07-16 21:34:44 ( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ )
-▬▬▬.◙.▬▬▬
-═▂▄▄▓▄▄▂
-◢◤ █▀🐒▀████▄▄▄▄◢◤
-█▄ █ー ███▀▀▀▀▀▀▀╬
-◥█████◤
-══╩══╩═
---- SERVIDOR DESLIGADO EM 2026-07-16 21:38:01 ---
-07/16 21:19:34 [CS2BombDamage] [Server] Unpacked damage data for 2 bomb sites (149554 values) on de_anubis.
-07/16 21:19:34 1.265625 Long frame (WarmupPeriod): 40.69ms elapsed, 40.25ms sim time, 1 ticks, 81..81.
-[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
-07/16 21:19:35 [Server] SV:  Connection to Steam servers successful.
-07/16 21:19:35 [Server] SV:  ServerSteamID=[A:1:4001589248:50548] (90289098555877376).
-07/16 21:19:35 [STARTUP] {5.298} logged on to Steam
-07/16 21:19:35 [SteamNetSockets] Gameserver logged on to Steam, assigned identity steamid:90289098555877376
-07/16 21:19:35 [SteamNetSockets] AuthStatus (steamid:90289098555877376):  Attempting  (Requesting cert)
-07/16 21:19:35 [SteamNetSockets] Set SteamNetworkingSockets P2P_STUN_ServerList to '162.254.199.181:3478' as per SteamNetworkingSocketsSerialized
-07/16 21:19:36 [Server] SV:  VAC secure mode is activated.
-07/16 21:19:36 [SteamNetSockets] AuthStatus (steamid:90289098555877376):  OK  (OK)
-07/16 21:19:36 [SteamNetSockets] Certificate expires in 48h00m at 1784420376 (current time 1784247575), will renew in 46h00m
-07/16 21:19:36 GC Connection established for server version 2000876, instance idx 1
-07/16 21:19:36 [STARTUP] {5.740} activated session on GC
-07/16 21:19:48 autokick is disabled for Jaques
-07/16 21:19:48 [ServerLog] rcon from "192.168.100.173:57052": command "list"
-07/16 21:19:48 15.609375 Long frame (WarmupPeriod): 16.37ms elapsed, 15.95ms sim time, 1 ticks, 999..999.
-07/16 21:19:55 autokick is disabled for Jaques
-07/16 21:19:55 [ServerLog] rcon from "192.168.100.173:57722": command "status"
-07/16 21:19:55 Server:  Running [0.0.0.0:27015]
-07/16 21:19:55 Client:  Disconnected
-07/16 21:19:55 [EngineServiceManager] ----- Status -----
-07/16 21:19:55 [EngineServiceManager] @ Current  :  game
-07/16 21:19:55 [Server] source   : console
-07/16 21:19:55 [Server] hostname : [CS2]ASTRAL SERVER SKINS | KNIFE | WS | VIPNIGHT | RANKED
-07/16 21:19:55 [Server] spawn    : 1
-07/16 21:19:55 [Server] version  : 1.41.7.1/14171 10847 secure  public
-07/16 21:19:55 [Server] steamid  : [A:1:4001589248:50548] (90289098555877376)
-07/16 21:19:55 [Server] udp/ip   : 0.0.0.0:27015 (public 45.190.220.224:27015)
-07/16 21:19:55 [Server] os/type  : Linux dedicated
-07/16 21:19:55 [Server] players  : 0 humans, 2 bots (0 max) (not hibernating) (unreserved)
-07/16 21:19:55 [Server] ---------spawngroups----
-07/16 21:19:55 [Server] loaded spawngroup(  1)  : SV:  [1: de_anubis | main lump | mapload]
-07/16 21:19:55 [Server] loaded spawngroup(  2)  : SV:  [2: prefabs/misc/terrorist_team_intro | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  3)  : SV:  [3: prefabs/misc/team_select | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  4)  : SV:  [4: prefabs/misc/end_of_match | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  5)  : SV:  [5: prefabs/misc/counterterrorist_team_intro_variant2 | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  6)  : SV:  [6: prefabs/misc/terrorist_team_intro_variant2 | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  7)  : SV:  [7: prefabs/misc/counterterrorist_team_intro | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] loaded spawngroup(  8)  : SV:  [8: maps/prefabs/de_anubis/de_anubis_skybox | main lump | mapload | point_prefab]
-07/16 21:19:55 [Server] ---------players--------
-07/16 21:19:55 [Server]   id     time ping loss      state   rate adr name
-07/16 21:19:55 [Server]    0      BOT    0    0     active      0 'Jaques'
-07/16 21:19:55 [Server]    1      BOT    0    0     active      0 'Lieutenant'
-07/16 21:19:55 [Server] #end
-07/16 21:20:08 35.234375 Long frame (WarmupPeriod): 21.78ms elapsed, 21.42ms sim time, 1 ticks, 2255..2255.
-07/16 21:21:41 autokick is disabled for Jaques
-07/16 21:21:41 [ServerLog] rcon from "192.168.100.173:50460": command "meta list"
-07/16 21:22:35 182.187500 Long frame (WarmupPeriod): 19.40ms elapsed, 0.67ms sim time, 1 ticks, 11660..11660.
-07/16 21:24:05 [EngineServiceManager] Server asked to sleep for 14.283ms, but plat time advanced by 13.733ms.  (We woke up 0.550ms early)
-07/16 21:24:05 SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
-07/16 21:24:05 [HostStateManager] CHostStateMgr::QueueNewRequest( Quitting, 3 )
-07/16 21:24:05 [HostStateManager] HostStateRequest::Start(HSR_QUIT)
-07/16 21:24:05 [Server] SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
-07/16 21:24:05 [Server] CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 CPlayerVoiceListener::PostSpawnGroupUnload()
-07/16 21:24:05 [Server] CSteam3ServerS1::ShutdownGameServer
-07/16 21:24:05 [Networking] CNetworkSystem::ShutdownGameServer
-07/16 21:24:05 [Networking] Closing 'server' UDP listen socket
-07/16 21:24:05 [Networking] Closing 'server' poll group
-07/16 21:24:05 [Networking] CNetworkSystem::CleanupDebugOutputFunction()
-[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
-07/16 21:24:05 [Server] CSource2Server::GameServerSteamAPIDeactivated()
-07/16 21:24:05 [Server] SV:  IGameSystem::LoopDeactivateAllSystems {
-07/16 21:24:05 [Host] HO:  IGameSystem::LoopDeactivateAllSystems {
-07/16 21:24:05 [Host] HO:  } IGameSystem::LoopDeactivateAllSystems done
-07/16 21:24:05 [Server] SV:  } IGameSystem::LoopDeactivateAllSystems done
-07/16 21:24:05 [stringtables] SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
-07/16 21:24:05 [stringtables] CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
-07/16 21:24:05 CPlayerVoiceListener::GameShutdown()
-07/16 21:24:05 [Server] SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
-07/16 21:24:05 [Server] SV:  CGameRules::CGameRules destructed
-07/16 21:24:05 [HostStateManager] Host activate: Quitting
-07/16 21:24:05 Dispatching EventAppShutdown_t {
-07/16 21:24:05 Requested non-existent write path USRLOCAL!
-07/16 21:24:05 Requested non-existent write path USRLOCAL!
-07/16 21:24:05 [SplitScreen] Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
-07/16 21:24:05 Requested non-existent write path USRLOCAL!
-07/16 21:24:05 Requested non-existent write path USRLOCAL!
-07/16 21:24:05 Requested non-existent write path USRLOCAL!
-07/16 21:24:05 [SplitScreen] Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
-07/16 21:24:05 } Dispatched EventAppShutdown_t
-07/16 21:24:05 MainLoop returning
-07/16 21:24:05 [Server] CSharedEdictChangeInfo high water mark 393
-07/16 21:24:05 Source2Shutdown
-07/16 21:24:05 ShutdownSource2Logging
-CNetworkSystem::Shutdown()
-CNetworkSystem::CloseAllSockets()
-Forgot to remove resource type manager for type vsnap!
-Forgot to remove resource type manager for type vpcf!
-Forgot to remove resource type manager for type vcss!
-Forgot to remove resource type manager for type vxml!
-Forgot to remove resource type manager for type vpost!
-
-----------------------------------------------------
-( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ ) (Server Desligado)  2026-07-16 21:38:01 ( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ )
-▬▬▬.◙.▬▬▬
-═▂▄▄▓▄▄▂
-◢◤ █▀🐒▀████▄▄▄▄◢◤
-█▄ █ー ███▀▀▀▀▀▀▀╬
-◥█████◤
-══╩══╩═
---- SERVIDOR DESLIGADO EM 2026-07-16 21:49:35 ---
-ï»¿USRLOCAL path not found!
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/liblocalize.so, got 0x56493224a8a0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/librendersystemempty.so, got 0x56493225d0a0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libresourcesystem.so, got 0x56493225dd40
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libschemasystem.so, got 0x56493225eb80
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libmaterialsystem2.so, got 0x564932260ad0
-05/26 15:44:56 Trying to set dxlevel (111) which is higher than the card can support (110)!
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libmeshsystem.so, got 0x564932261df0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libworldrenderer.so, got 0x564932262c40
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libpulse_system.so, got 0x564932263a30
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libvscript.so, got 0x564932264660
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libnetworksystem.so, got 0x564932264e40
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libanimationsystem.so, got 0x564932267c90
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libvphysics2.so, got 0x564932321a60
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libsoundsystem.so, got 0x5649323346c0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libscenesystem.so, got 0x56493234ca70
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libserver_valve.so, got (nil)
-Loaded libserver_valve.so, got (nil)
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/bin/linuxsteamrt64/libserver.so, got 0x564932367060
-05/26 15:44:56 [Filesystem] ---------------
-05/26 15:44:56 [Filesystem] Path ID:             File Path:
-05/26 15:44:56 [Filesystem] ADDONS               "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_addons/" 
-05/26 15:44:56 [Filesystem] CONTENT              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/content/csgo/" 
-05/26 15:44:56 [Filesystem] CONTENT              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/content/csgo_imported/" 
-05/26 15:44:56 [Filesystem] CONTENT              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/content/csgo_core/" 
-05/26 15:44:56 [Filesystem] CONTENT              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/content/core/" 
-05/26 15:44:56 [Filesystem] CONTENTADDONS        "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/content/csgo_addons/" 
-05/26 15:44:56 [Filesystem] CONTENTROOT          "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/content/" 
-05/26 15:44:56 [Filesystem] DEFAULT_WRITE_PATH   "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk
-05/26 15:44:56 [Filesystem] DEFAULT_WRITE_PATH   "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/" 
-05/26 15:44:56 [Filesystem] EXECUTABLE_PATH      "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/" 
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/pak01.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/pak01.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/pak01.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/shaders_vulkan.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/shaders_vulkan.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/shaders_vulkan.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/shaders_vulkan.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/shaders_vulkan.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/shaders_vulkan.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/" 
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/" 
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/" 
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/bin/linuxsteamrt64/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/bin/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/bin/linuxsteamrt64/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/bin/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/bin/linuxsteamrt64/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/bin/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/bin/linuxsteamrt64/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/bin/" 
-05/26 15:44:56 [Filesystem] GAMEROOT             "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/" 
-05/26 15:44:56 [Filesystem] MOD                  "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk
-05/26 15:44:56 [Filesystem] MOD                  "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/pak01.vpk
-05/26 15:44:56 [Filesystem] MOD                  "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/pak01.vpk
-05/26 15:44:56 [Filesystem] MOD                  "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/" 
-05/26 15:44:56 [Filesystem] MOD                  "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/" 
-05/26 15:44:56 [Filesystem] MOD                  "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/" 
-05/26 15:44:56 [Filesystem] OFFICIAL_ADDONS      "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_community_addons/" 
-05/26 15:44:56 [Filesystem] PLATFORM             "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/pak01.vpk
-05/26 15:44:56 [Filesystem] PLATFORM             "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE        "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/csgo/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE        "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/csgo_imported/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE        "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/csgo_core/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE        "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/core/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE        "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/csgo_community_addons/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE_MOD    "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/csgo/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE_ROOT   "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/" 
-05/26 15:44:56 [CommandLine] command line arguments:
-05/26 15:44:56 [CommandLine] -dedicated -nojoy -nobreakpad -low -condebug -usercon -insecure -port 27020 +rcon_port 27020 +map de_anubis -maxplayers 32 +hostname CS2 Server +game_type 0 +game_mode 0
-05/26 15:44:56 [CommandLine] protected command line arguments (stripped from above):
-05/26 15:44:56 [CommandLine] +rcon_password <protected>
-05/26 15:44:56 [Networking] Network System Initialized
-05/26 15:44:56 [SceneSystem] MOD desires lightbinner GPU but is unsupported by HW (SupportsCompute=0 CubeMapArrays=0)
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x5649321ea7e0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/bin/linuxsteamrt64/libhost.so, got 0x564932399b80
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libscenefilecache.so, got 0x5649323ad7f0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libparticles.so, got 0x5649323c00a0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/bin/linuxsteamrt64/libmatchmaking.so, got 0x5649323d4850
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libv8system.so, got 0x5649323e8ec0
-05/26 15:44:56 Physics Console Communications is not initialized
-05/26 15:44:56 GameTypes: missing mapgroupsSP entry for game type/mode (custom/custom).
-05/26 15:44:56 GameTypes: missing mapgroupsSP entry for game type/mode (cooperative/cooperative).
-05/26 15:44:56 GameTypes: missing mapgroupsSP entry for game type/mode (cooperative/coopmission).
-05/26 15:44:56 [Server] Event System loaded 94 events from file: vpk:/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/pak01.vpk:resource/core.gameevents.
-05/26 15:44:56 [Server] Event System loaded 50 events from file: vpk:/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk:resource/game.gameevents.
-05/26 15:44:56 [Server] Event System loaded 145 events from file: vpk:/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk:./resource/mod.gameevents.
-05/26 15:44:56 [Networking] CEntitySystem::BuildEntityNetworking (parallel build of server) took 43.022 msecs for 211 out of 293 classes
-05/26 15:44:56 [STARTUP] {0.676} server module init ok
-05/26 15:44:57 [HostStateManager] CHostStateMgr::QueueNewRequest( Idle (console), 1 )
-05/26 15:44:57 Source2Init OK
-05/26 15:44:57 [HostStateManager] HostStateRequest::Start(HSR_IDLE):  loop(console) id(1) addons() desc(Idle (console))
-05/26 15:44:57 [EngineServiceManager] SwitchToLoop console requested:  id [1] addons []
-05/26 15:44:58 [HostStateManager] Host activate: Idle (console)
-WatchDog! Server took too long to process (probably infinite loop)
-05/26 15:45:58 FATAL ERROR: Watchdog timeout exceeded, exiting
- 0 FATAL ERROR: Watchdog timeout exceeded, exiting
-
-
-----------------------------------------------------
-( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ ) (Server Desligado)  2026-07-16 21:49:35 ( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ )
-▬▬▬.◙.▬▬▬
-═▂▄▄▓▄▄▂
-◢◤ █▀🐒▀████▄▄▄▄◢◤
-█▄ █ー ███▀▀▀▀▀▀▀╬
-◥█████◤
-══╩══╩═
---- SERVIDOR DESLIGADO EM 2026-07-16 21:51:16 ---
-ï»¿USRLOCAL path not found!
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/liblocalize.so, got 0x56493224a8a0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/librendersystemempty.so, got 0x56493225d0a0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libresourcesystem.so, got 0x56493225dd40
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libschemasystem.so, got 0x56493225eb80
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libmaterialsystem2.so, got 0x564932260ad0
-05/26 15:44:56 Trying to set dxlevel (111) which is higher than the card can support (110)!
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libmeshsystem.so, got 0x564932261df0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libworldrenderer.so, got 0x564932262c40
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libpulse_system.so, got 0x564932263a30
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libvscript.so, got 0x564932264660
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libnetworksystem.so, got 0x564932264e40
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libanimationsystem.so, got 0x564932267c90
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libvphysics2.so, got 0x564932321a60
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libsoundsystem.so, got 0x5649323346c0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libscenesystem.so, got 0x56493234ca70
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libserver_valve.so, got (nil)
-Loaded libserver_valve.so, got (nil)
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/bin/linuxsteamrt64/libserver.so, got 0x564932367060
-05/26 15:44:56 [Filesystem] ---------------
-05/26 15:44:56 [Filesystem] Path ID:             File Path:
-05/26 15:44:56 [Filesystem] ADDONS               "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_addons/" 
-05/26 15:44:56 [Filesystem] CONTENT              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/content/csgo/" 
-05/26 15:44:56 [Filesystem] CONTENT              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/content/csgo_imported/" 
-05/26 15:44:56 [Filesystem] CONTENT              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/content/csgo_core/" 
-05/26 15:44:56 [Filesystem] CONTENT              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/content/core/" 
-05/26 15:44:56 [Filesystem] CONTENTADDONS        "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/content/csgo_addons/" 
-05/26 15:44:56 [Filesystem] CONTENTROOT          "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/content/" 
-05/26 15:44:56 [Filesystem] DEFAULT_WRITE_PATH   "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk
-05/26 15:44:56 [Filesystem] DEFAULT_WRITE_PATH   "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/" 
-05/26 15:44:56 [Filesystem] EXECUTABLE_PATH      "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/" 
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/pak01.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/pak01.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/pak01.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/shaders_vulkan.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/shaders_vulkan.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/shaders_vulkan.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/shaders_vulkan.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/shaders_vulkan.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/shaders_vulkan.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/" 
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/" 
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/" 
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/bin/linuxsteamrt64/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/bin/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/bin/linuxsteamrt64/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/bin/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/bin/linuxsteamrt64/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/bin/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/bin/linuxsteamrt64/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/bin/" 
-05/26 15:44:56 [Filesystem] GAMEROOT             "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/" 
-05/26 15:44:56 [Filesystem] MOD                  "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk
-05/26 15:44:56 [Filesystem] MOD                  "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/pak01.vpk
-05/26 15:44:56 [Filesystem] MOD                  "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/pak01.vpk
-05/26 15:44:56 [Filesystem] MOD                  "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/" 
-05/26 15:44:56 [Filesystem] MOD                  "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/" 
-05/26 15:44:56 [Filesystem] MOD                  "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/" 
-05/26 15:44:56 [Filesystem] OFFICIAL_ADDONS      "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_community_addons/" 
-05/26 15:44:56 [Filesystem] PLATFORM             "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/pak01.vpk
-05/26 15:44:56 [Filesystem] PLATFORM             "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE        "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/csgo/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE        "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/csgo_imported/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE        "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/csgo_core/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE        "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/core/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE        "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/csgo_community_addons/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE_MOD    "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/csgo/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE_ROOT   "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/" 
-05/26 15:44:56 [CommandLine] command line arguments:
-05/26 15:44:56 [CommandLine] -dedicated -nojoy -nobreakpad -low -condebug -usercon -insecure -port 27020 +rcon_port 27020 +map de_anubis -maxplayers 32 +hostname CS2 Server +game_type 0 +game_mode 0
-05/26 15:44:56 [CommandLine] protected command line arguments (stripped from above):
-05/26 15:44:56 [CommandLine] +rcon_password <protected>
-05/26 15:44:56 [Networking] Network System Initialized
-05/26 15:44:56 [SceneSystem] MOD desires lightbinner GPU but is unsupported by HW (SupportsCompute=0 CubeMapArrays=0)
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x5649321ea7e0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/bin/linuxsteamrt64/libhost.so, got 0x564932399b80
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libscenefilecache.so, got 0x5649323ad7f0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libparticles.so, got 0x5649323c00a0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/bin/linuxsteamrt64/libmatchmaking.so, got 0x5649323d4850
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libv8system.so, got 0x5649323e8ec0
-05/26 15:44:56 Physics Console Communications is not initialized
-05/26 15:44:56 GameTypes: missing mapgroupsSP entry for game type/mode (custom/custom).
-05/26 15:44:56 GameTypes: missing mapgroupsSP entry for game type/mode (cooperative/cooperative).
-05/26 15:44:56 GameTypes: missing mapgroupsSP entry for game type/mode (cooperative/coopmission).
-05/26 15:44:56 [Server] Event System loaded 94 events from file: vpk:/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/pak01.vpk:resource/core.gameevents.
-05/26 15:44:56 [Server] Event System loaded 50 events from file: vpk:/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk:resource/game.gameevents.
-05/26 15:44:56 [Server] Event System loaded 145 events from file: vpk:/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk:./resource/mod.gameevents.
-05/26 15:44:56 [Networking] CEntitySystem::BuildEntityNetworking (parallel build of server) took 43.022 msecs for 211 out of 293 classes
-05/26 15:44:56 [STARTUP] {0.676} server module init ok
-05/26 15:44:57 [HostStateManager] CHostStateMgr::QueueNewRequest( Idle (console), 1 )
-05/26 15:44:57 Source2Init OK
-05/26 15:44:57 [HostStateManager] HostStateRequest::Start(HSR_IDLE):  loop(console) id(1) addons() desc(Idle (console))
-05/26 15:44:57 [EngineServiceManager] SwitchToLoop console requested:  id [1] addons []
-05/26 15:44:58 [HostStateManager] Host activate: Idle (console)
-WatchDog! Server took too long to process (probably infinite loop)
-05/26 15:45:58 FATAL ERROR: Watchdog timeout exceeded, exiting
- 0 FATAL ERROR: Watchdog timeout exceeded, exiting
-
-
-----------------------------------------------------
-( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ ) (Server Desligado)  2026-07-16 21:51:16 ( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ )
-▬▬▬.◙.▬▬▬
-═▂▄▄▓▄▄▂
-◢◤ █▀🐒▀████▄▄▄▄◢◤
-█▄ █ー ███▀▀▀▀▀▀▀╬
-◥█████◤
-══╩══╩═
---- SERVIDOR DESLIGADO EM 2026-07-16 22:05:17 ---
-ï»¿USRLOCAL path not found!
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/liblocalize.so, got 0x56493224a8a0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/librendersystemempty.so, got 0x56493225d0a0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libresourcesystem.so, got 0x56493225dd40
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libschemasystem.so, got 0x56493225eb80
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libmaterialsystem2.so, got 0x564932260ad0
-05/26 15:44:56 Trying to set dxlevel (111) which is higher than the card can support (110)!
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libmeshsystem.so, got 0x564932261df0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libworldrenderer.so, got 0x564932262c40
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libpulse_system.so, got 0x564932263a30
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libvscript.so, got 0x564932264660
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libnetworksystem.so, got 0x564932264e40
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libanimationsystem.so, got 0x564932267c90
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libvphysics2.so, got 0x564932321a60
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libsoundsystem.so, got 0x5649323346c0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libscenesystem.so, got 0x56493234ca70
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libserver_valve.so, got (nil)
-Loaded libserver_valve.so, got (nil)
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/bin/linuxsteamrt64/libserver.so, got 0x564932367060
-05/26 15:44:56 [Filesystem] ---------------
-05/26 15:44:56 [Filesystem] Path ID:             File Path:
-05/26 15:44:56 [Filesystem] ADDONS               "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_addons/" 
-05/26 15:44:56 [Filesystem] CONTENT              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/content/csgo/" 
-05/26 15:44:56 [Filesystem] CONTENT              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/content/csgo_imported/" 
-05/26 15:44:56 [Filesystem] CONTENT              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/content/csgo_core/" 
-05/26 15:44:56 [Filesystem] CONTENT              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/content/core/" 
-05/26 15:44:56 [Filesystem] CONTENTADDONS        "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/content/csgo_addons/" 
-05/26 15:44:56 [Filesystem] CONTENTROOT          "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/content/" 
-05/26 15:44:56 [Filesystem] DEFAULT_WRITE_PATH   "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk
-05/26 15:44:56 [Filesystem] DEFAULT_WRITE_PATH   "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/" 
-05/26 15:44:56 [Filesystem] EXECUTABLE_PATH      "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/" 
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/pak01.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/pak01.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/pak01.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/shaders_vulkan.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/shaders_vulkan.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/shaders_vulkan.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/shaders_vulkan.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/shaders_vulkan.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/shaders_vulkan.vpk
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/" 
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/" 
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/" 
-05/26 15:44:56 [Filesystem] GAME                 "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/bin/linuxsteamrt64/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/bin/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/bin/linuxsteamrt64/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/bin/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/bin/linuxsteamrt64/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/bin/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/bin/linuxsteamrt64/" 
-05/26 15:44:56 [Filesystem] GAMEBIN              "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/bin/" 
-05/26 15:44:56 [Filesystem] GAMEROOT             "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/" 
-05/26 15:44:56 [Filesystem] MOD                  "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk
-05/26 15:44:56 [Filesystem] MOD                  "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/pak01.vpk
-05/26 15:44:56 [Filesystem] MOD                  "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/pak01.vpk
-05/26 15:44:56 [Filesystem] MOD                  "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/" 
-05/26 15:44:56 [Filesystem] MOD                  "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_imported/" 
-05/26 15:44:56 [Filesystem] MOD                  "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_core/" 
-05/26 15:44:56 [Filesystem] OFFICIAL_ADDONS      "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo_community_addons/" 
-05/26 15:44:56 [Filesystem] PLATFORM             "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/pak01.vpk" (vpk) /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/pak01.vpk
-05/26 15:44:56 [Filesystem] PLATFORM             "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE        "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/csgo/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE        "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/csgo_imported/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE        "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/csgo_core/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE        "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/core/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE        "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/csgo_community_addons/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE_MOD    "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/csgo/" 
-05/26 15:44:56 [Filesystem] SHADER_SOURCE_ROOT   "/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/src/shaders/" 
-05/26 15:44:56 [CommandLine] command line arguments:
-05/26 15:44:56 [CommandLine] -dedicated -nojoy -nobreakpad -low -condebug -usercon -insecure -port 27020 +rcon_port 27020 +map de_anubis -maxplayers 32 +hostname CS2 Server +game_type 0 +game_mode 0
-05/26 15:44:56 [CommandLine] protected command line arguments (stripped from above):
-05/26 15:44:56 [CommandLine] +rcon_password <protected>
-05/26 15:44:56 [Networking] Network System Initialized
-05/26 15:44:56 [SceneSystem] MOD desires lightbinner GPU but is unsupported by HW (SupportsCompute=0 CubeMapArrays=0)
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x5649321ea7e0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/bin/linuxsteamrt64/libhost.so, got 0x564932399b80
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libscenefilecache.so, got 0x5649323ad7f0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libparticles.so, got 0x5649323c00a0
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/bin/linuxsteamrt64/libmatchmaking.so, got 0x5649323d4850
-Loaded /media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libv8system.so, got 0x5649323e8ec0
-05/26 15:44:56 Physics Console Communications is not initialized
-05/26 15:44:56 GameTypes: missing mapgroupsSP entry for game type/mode (custom/custom).
-05/26 15:44:56 GameTypes: missing mapgroupsSP entry for game type/mode (cooperative/cooperative).
-05/26 15:44:56 GameTypes: missing mapgroupsSP entry for game type/mode (cooperative/coopmission).
-05/26 15:44:56 [Server] Event System loaded 94 events from file: vpk:/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/core/pak01.vpk:resource/core.gameevents.
-05/26 15:44:56 [Server] Event System loaded 50 events from file: vpk:/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk:resource/game.gameevents.
-05/26 15:44:56 [Server] Event System loaded 145 events from file: vpk:/media/astral/7DFD-F7FB/Counter-Strike2-Server/cs2/game/csgo/pak01.vpk:./resource/mod.gameevents.
-05/26 15:44:56 [Networking] CEntitySystem::BuildEntityNetworking (parallel build of server) took 43.022 msecs for 211 out of 293 classes
-05/26 15:44:56 [STARTUP] {0.676} server module init ok
-05/26 15:44:57 [HostStateManager] CHostStateMgr::QueueNewRequest( Idle (console), 1 )
-05/26 15:44:57 Source2Init OK
-05/26 15:44:57 [HostStateManager] HostStateRequest::Start(HSR_IDLE):  loop(console) id(1) addons() desc(Idle (console))
-05/26 15:44:57 [EngineServiceManager] SwitchToLoop console requested:  id [1] addons []
-05/26 15:44:58 [HostStateManager] Host activate: Idle (console)
-WatchDog! Server took too long to process (probably infinite loop)
-05/26 15:45:58 FATAL ERROR: Watchdog timeout exceeded, exiting
- 0 FATAL ERROR: Watchdog timeout exceeded, exiting
-
-
-----------------------------------------------------
-( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ ) (Server Desligado)  2026-07-16 22:05:17 ( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ )
-▬▬▬.◙.▬▬▬
-═▂▄▄▓▄▄▂
-◢◤ █▀🐒▀████▄▄▄▄◢◤
-█▄ █ー ███▀▀▀▀▀▀▀╬
-◥█████◤
-══╩══╩═
---- SERVIDOR DESLIGADO EM 2026-07-16 22:06:11 ---
-07/16 22:05:23 [Server]       ct_models {
-07/16 22:05:23 [Server]          ctm_gign
-07/16 22:05:23 [Server]          ctm_gign_variantA
-07/16 22:05:23 [Server]          ctm_gign_variantB
-07/16 22:05:23 [Server]          ctm_gign_variantC
-07/16 22:05:23 [Server]          ctm_gign_variantD
-07/16 22:05:23 [Server]       }
-07/16 22:05:23 [Server]       t_models {
-07/16 22:05:23 [Server]          tm_leet_variantA
-07/16 22:05:23 [Server]          tm_leet_variantB
-07/16 22:05:23 [Server]          tm_leet_variantC
-07/16 22:05:23 [Server]          tm_leet_variantD
-07/16 22:05:23 [Server]          tm_leet_variantE
-07/16 22:05:23 [Server]       }
-07/16 22:05:23 [Server]     }
-07/16 22:05:23 [Server]   }
-07/16 22:05:23 [Server] CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
-07/16 22:05:23 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
-07/16 22:05:23 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
-07/16 22:05:23 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
-07/16 22:05:23 [WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 48.994307ms
-07/16 22:05:23 [ResourceSystem] Failed loading resource "maps/prefabs/misc/terrorist_team_intro_variant2/world_visibility.vvis_c" (ERROR_FILEOPEN: File not found)
-07/16 22:05:23 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
-07/16 22:05:23 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
-07/16 22:05:23 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
-07/16 22:05:23 [Server] CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
-07/16 22:05:23 [Server] SV:  IGameSystem::LoopActivateAllSystems {
-07/16 22:05:23 [Host] HO:  IGameSystem::LoopActivateAllSystems {
-07/16 22:05:23 [Host] HO:  } IGameSystem::LoopActivateAllSystems done
-07/16 22:05:23 [Server] SV:  } IGameSystem::LoopActivateAllSystems done
-07/16 22:05:23 [Server] Created physics for de_anubis
-07/16 22:05:23 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
-  used during construction differ from defaults. Please re-export the map.
-07/16 22:05:23 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
-  used during construction differ from defaults. Please re-export the map.
-07/16 22:05:23 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
-  used during construction differ from defaults. Please re-export the map.
-07/16 22:05:23 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
-  used during construction differ from defaults. Please re-export the map.
-07/16 22:05:23 [Server] SV:  64 player server started
-07/16 22:05:23 [Server] CSource2Server::GameServerSteamAPIActivated()
-07/16 22:05:23 ClientPutInServer create new player controller [Cavalry]
-07/16 22:05:23 [Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
-07/16 22:05:23 [Server] [Cavalry] cl_interp_ratio='', LerpTime=0
-07/16 22:05:23 "Cavalry<0><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 2 willSwitch 0, 1.27 
-07/16 22:05:23 ClientPutInServer create new player controller [Romanov]
-07/16 22:05:23 [Server] [Romanov] cl_interp_ratio='', LerpTime=0
-07/16 22:05:23 "Romanov<1><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 3 willSwitch 0, 1.27 
-07/16 22:05:23 [HostStateManager] Host activate: Loading (de_anubis)
-07/16 22:05:23 "Cavalry<0><BOT><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 1.28 
-07/16 22:05:23 "Romanov<1><BOT><CT>" OnPreResetRound => CTMDBG, team 3  will switch 0 1.28 
-07/16 22:05:23 [CS2BombDamage] [Server] Unpacked damage data for 2 bomb sites (149554 values) on de_anubis.
-07/16 22:05:23 1.281250 Long frame (WarmupPeriod): 40.89ms elapsed, 40.42ms sim time, 1 ticks, 82..82.
-07/16 22:05:24 [Server] SV:  Connection to Steam servers successful.
-07/16 22:05:24 [Server] SV:  ServerSteamID=[A:1:3293084672:50549] (90289102142340096).
-07/16 22:05:24 [STARTUP] {3.523} logged on to Steam
-07/16 22:05:24 [SteamNetSockets] Gameserver logged on to Steam, assigned identity steamid:90289102142340096
-07/16 22:05:24 [SteamNetSockets] AuthStatus (steamid:90289102142340096):  Attempting  (Requesting cert)
-07/16 22:05:24 [SteamNetSockets] Set SteamNetworkingSockets P2P_STUN_ServerList to '155.133.227.55:3478' as per SteamNetworkingSocketsSerialized
-[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
-07/16 22:05:24 [SteamNetSockets] AuthStatus (steamid:90289102142340096):  OK  (OK)
-07/16 22:05:24 [SteamNetSockets] Certificate expires in 48h00m at 1784423124 (current time 1784250323), will renew in 46h00m
-07/16 22:05:24 [Server] SV:  VAC secure mode is activated.
-07/16 22:05:24 GC Connection established for server version 2000876, instance idx 1
-07/16 22:05:24 [STARTUP] {3.854} activated session on GC
-07/16 22:05:32 autokick is disabled for Cavalry
-07/16 22:05:32 [ServerLog] rcon from "192.168.100.173:38900": command "status"
-07/16 22:05:32 Server:  Running [0.0.0.0:27015]
-07/16 22:05:32 Client:  Disconnected
-07/16 22:05:32 [EngineServiceManager] ----- Status -----
-07/16 22:05:32 [EngineServiceManager] @ Current  :  game
-07/16 22:05:32 [Server] source   : console
-07/16 22:05:32 [Server] hostname : [CS2]ASTRAL SERVER SKINS | KNIFE | WS | VIPNIGHT | RANKED
-07/16 22:05:32 [Server] spawn    : 1
-07/16 22:05:32 [Server] version  : 1.41.7.1/14171 10847 secure  public
-07/16 22:05:32 [Server] steamid  : [A:1:3293084672:50549] (90289102142340096)
-07/16 22:05:32 [Server] udp/ip   : 0.0.0.0:27015 (public 45.190.220.224:27015)
-07/16 22:05:32 [Server] os/type  : Linux dedicated
-07/16 22:05:32 [Server] players  : 0 humans, 2 bots (0 max) (not hibernating) (unreserved)
-07/16 22:05:32 [Server] ---------spawngroups----
-07/16 22:05:32 [Server] loaded spawngroup(  1)  : SV:  [1: de_anubis | main lump | mapload]
-07/16 22:05:32 [Server] loaded spawngroup(  2)  : SV:  [2: prefabs/misc/terrorist_team_intro | main lump | mapload | point_prefab]
-07/16 22:05:32 [Server] loaded spawngroup(  3)  : SV:  [3: prefabs/misc/team_select | main lump | mapload | point_prefab]
-07/16 22:05:32 [Server] loaded spawngroup(  4)  : SV:  [4: prefabs/misc/end_of_match | main lump | mapload | point_prefab]
-07/16 22:05:32 [Server] loaded spawngroup(  5)  : SV:  [5: prefabs/misc/counterterrorist_team_intro_variant2 | main lump | mapload | point_prefab]
-07/16 22:05:32 [Server] loaded spawngroup(  6)  : SV:  [6: prefabs/misc/terrorist_team_intro_variant2 | main lump | mapload | point_prefab]
-07/16 22:05:32 [Server] loaded spawngroup(  7)  : SV:  [7: prefabs/misc/counterterrorist_team_intro | main lump | mapload | point_prefab]
-07/16 22:05:32 [Server] loaded spawngroup(  8)  : SV:  [8: maps/prefabs/de_anubis/de_anubis_skybox | main lump | mapload | point_prefab]
-07/16 22:05:32 [Server] ---------players--------
-07/16 22:05:32 [Server]   id     time ping loss      state   rate adr name
-07/16 22:05:32 [Server]    0      BOT    0    0     active      0 'Cavalry'
-07/16 22:05:32 [Server]    1      BOT    0    0     active      0 'Romanov'
-07/16 22:05:32 [Server] #end
-07/16 22:05:48 autokick is disabled for Cavalry
-07/16 22:05:48 [ServerLog] rcon from "192.168.100.173:49528": command "meta list"
-07/16 22:05:55 [SV CommandQueue] 'Cavalry' took 9.8ms to execute 1 commands, backlog is 0 commands
-07/16 22:05:56 autokick is disabled for Cavalry
-07/16 22:05:56 [ServerLog] rcon from "192.168.100.173:45978": command "meta version"
-07/16 22:06:03 autokick is disabled for Cavalry
-07/16 22:06:03 [ServerLog] rcon from "192.168.100.173:45984": command "meta list"
-
-----------------------------------------------------
-( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ ) (Server Desligado)  2026-07-16 22:06:11 ( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ )
-▬▬▬.◙.▬▬▬
-═▂▄▄▓▄▄▂
-◢◤ █▀🐒▀████▄▄▄▄◢◤
-█▄ █ー ███▀▀▀▀▀▀▀╬
-◥█████◤
-══╩══╩═
---- SERVIDOR DESLIGADO EM 2026-07-16 22:24:14 ---
-07/16 22:19:16 [SteamNetSockets] SteamNetworkingSockets lock held for 83.1ms.  (Performance warning.)  SteamServersConnected_t,BeginFetchNetworkConfig,ReallyAsyncCertRequest
-This is usually a symptom of a general performance problem such as thread starvation.
-07/16 22:19:16 [Server] SV:  VAC secure mode is activated.
-07/16 22:19:16 GC Connection established for server version 2000876, instance idx 1
-07/16 22:19:16 [STARTUP] {42.306} activated session on GC
-07/16 22:19:16 [SteamNetSockets] AuthStatus (steamid:90289102531179520):  OK  (OK)
-07/16 22:19:16 [SteamNetSockets] Certificate expires in 48h00m at 1784423956 (current time 1784251156), will renew in 46h00m
-07/16 22:19:22 [ServerLog] rcon from "192.168.100.173:50168": command "status"
-07/16 22:19:22 Server:  Inactive
-07/16 22:19:22 Client:  Disconnected
-07/16 22:19:22 [EngineServiceManager] ----- Status -----
-07/16 22:19:22 [EngineServiceManager]   Queued   :  game
-07/16 22:19:22 [EngineServiceManager] @ Current  :  levelload
-07/16 22:19:33 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
-07/16 22:19:33 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
-07/16 22:19:33 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
-07/16 22:19:33 [WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 46.822290ms
-07/16 22:19:33 [Server] SV:  Spawn Server: de_anubis
-07/16 22:19:33 [Server] CSource2Server::ApplyGameSettings game settings payload received:
-07/16 22:19:33 [Server]   ::ExecGameTypeCfg {
-07/16 22:19:33 [Server]     map {
-07/16 22:19:33 [Server]       mapname de_anubis
-07/16 22:19:33 [Server]     }
-07/16 22:19:33 [Server]     launchoptions {
-07/16 22:19:33 [Server]       levelname de_anubis
-07/16 22:19:33 [Server]       mode dedicated
-07/16 22:19:33 [Server]       loadmap int( 1 = 0x1 )
-07/16 22:19:33 [Server]       changelevel int( 0 = 0x0 )
-07/16 22:19:33 [Server]       map de_anubis
-07/16 22:19:33 [Server]       mapgroup 
-07/16 22:19:33 [Server]       requires_attr 
-07/16 22:19:33 [Server]       requires_attr_value int( -1 = 0xFFFFFFFF )
-07/16 22:19:33 [Server]       requires_attr_reward 
-07/16 22:19:33 [Server]       reward_drop_list int( -1 = 0xFFFFFFFF )
-07/16 22:19:33 [Server]       numSlots int( 10 = 0xA )
-07/16 22:19:33 [Server]       c_game_type int( 0 = 0x0 )
-07/16 22:19:33 [Server]       c_game_mode int( 1 = 0x1 )
-07/16 22:19:33 [Server]       default_game_type int( 0 = 0x0 )
-07/16 22:19:33 [Server]       default_game_mode int( 0 = 0x0 )
-07/16 22:19:33 [Server]       ct_arms models/weapons/ct_arms_gign.vmdl
-07/16 22:19:33 [Server]       t_arms models/weapons/t_arms.vmdl
-07/16 22:19:33 [Server]       ct_models {
-07/16 22:19:33 [Server]          ctm_gign
-07/16 22:19:33 [Server]          ctm_gign_variantA
-07/16 22:19:33 [Server]          ctm_gign_variantB
-07/16 22:19:33 [Server]          ctm_gign_variantC
-07/16 22:19:33 [Server]          ctm_gign_variantD
-07/16 22:19:33 [Server]       }
-07/16 22:19:33 [Server]       t_models {
-07/16 22:19:33 [Server]          tm_leet_variantA
-07/16 22:19:33 [Server]          tm_leet_variantB
-07/16 22:19:33 [Server]          tm_leet_variantC
-07/16 22:19:33 [Server]          tm_leet_variantD
-07/16 22:19:33 [Server]          tm_leet_variantE
-07/16 22:19:33 [Server]       }
-07/16 22:19:33 [Server]     }
-07/16 22:19:33 [Server]   }
-07/16 22:19:33 [Server] CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
-07/16 22:19:34 [ResourceSystem] Failed loading resource "maps/prefabs/misc/terrorist_team_intro_variant2/world_visibility.vvis_c" (ERROR_FILEOPEN: File not found)
-07/16 22:19:34 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
-07/16 22:19:34 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
-07/16 22:19:34 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
-07/16 22:19:34 [Server] CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
-07/16 22:19:34 [Server] SV:  IGameSystem::LoopActivateAllSystems {
-07/16 22:19:34 [Host] HO:  IGameSystem::LoopActivateAllSystems {
-07/16 22:19:34 [Host] HO:  } IGameSystem::LoopActivateAllSystems done
-07/16 22:19:34 [Server] SV:  } IGameSystem::LoopActivateAllSystems done
-07/16 22:19:34 [Server] Created physics for de_anubis
-07/16 22:19:34 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
-  used during construction differ from defaults. Please re-export the map.
-07/16 22:19:34 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
-  used during construction differ from defaults. Please re-export the map.
-07/16 22:19:34 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
-  used during construction differ from defaults. Please re-export the map.
-07/16 22:19:34 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
-  used during construction differ from defaults. Please re-export the map.
-07/16 22:19:34 [Server] SV:  64 player server started
-07/16 22:19:34 [Server] CSource2Server::GameServerSteamAPIActivated()
-07/16 22:19:34 ClientPutInServer create new player controller [Trapper]
-07/16 22:19:34 [Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
-07/16 22:19:34 [Server] [Trapper] cl_interp_ratio='', LerpTime=0
-07/16 22:19:34 "Trapper<0><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 2 willSwitch 0, 1.62 
-07/16 22:19:34 ClientPutInServer create new player controller [Lieutenant]
-07/16 22:19:34 [Server] [Lieutenant] cl_interp_ratio='', LerpTime=0
-07/16 22:19:34 "Lieutenant<1><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 3 willSwitch 0, 1.62 
-07/16 22:19:34 [HostStateManager] Host activate: Loading (de_anubis)
-07/16 22:19:34 "Trapper<0><BOT><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 1.64 
-07/16 22:19:34 "Lieutenant<1><BOT><CT>" OnPreResetRound => CTMDBG, team 3  will switch 0 1.64 
-07/16 22:19:35 [CS2BombDamage] [Server] Unpacked damage data for 2 bomb sites (149554 values) on de_anubis.
-07/16 22:19:35 1.687500 Long frame (WarmupPeriod): 31.21ms elapsed, 30.84ms sim time, 1 ticks, 108..108.
-07/16 22:19:37 3.640625 Long frame (WarmupPeriod): 97.51ms elapsed, 97.15ms sim time, 1 ticks, 233..233.
-07/16 22:19:39 autokick is disabled for Trapper
-07/16 22:19:39 [ServerLog] rcon from "192.168.100.173:46954": command "meta list"
-07/16 22:19:58 autokick is disabled for Trapper
-07/16 22:19:58 [ServerLog] rcon from "192.168.100.173:59938": command "meta info 1"
-07/16 22:21:08 95.015625 Long frame (WarmupPeriod): 19.55ms elapsed, 1.28ms sim time, 1 ticks, 6081..6081.
-07/16 22:21:12 99.515625 Long frame (WarmupPeriod): 19.57ms elapsed, 0.91ms sim time, 1 ticks, 6369..6369.
-07/16 22:21:42 [SV CommandQueue] 'Trapper' took 5.5ms to execute 1 commands, backlog is 0 commands
-07/16 22:21:42 [SV CommandQueue] 'Trapper' took 5.9ms to execute 1 commands, backlog is 0 commands
-07/16 22:21:42 129.000000 Long frame (WarmupPeriod): 21.40ms elapsed, 17.27ms sim time, 1 ticks, 8256..8256.
-
-----------------------------------------------------
-( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ ) (Server Desligado)  2026-07-16 22:24:14 ( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ )
-▬▬▬.◙.▬▬▬
-═▂▄▄▓▄▄▂
-◢◤ █▀🐒▀████▄▄▄▄◢◤
-█▄ █ー ███▀▀▀▀▀▀▀╬
-◥█████◤
-══╩══╩═
---- SERVIDOR DESLIGADO EM 2026-07-16 22:28:22 ---
-07/16 22:24:24 [Server]          ctm_gign_variantA
-07/16 22:24:24 [Server]          ctm_gign_variantB
-07/16 22:24:24 [Server]          ctm_gign_variantC
-07/16 22:24:24 [Server]          ctm_gign_variantD
-07/16 22:24:24 [Server]       }
-07/16 22:24:24 [Server]       t_models {
-07/16 22:24:24 [Server]          tm_leet_variantA
-07/16 22:24:24 [Server]          tm_leet_variantB
-07/16 22:24:24 [Server]          tm_leet_variantC
-07/16 22:24:24 [Server]          tm_leet_variantD
-07/16 22:24:24 [Server]          tm_leet_variantE
-07/16 22:24:24 [Server]       }
-07/16 22:24:24 [Server]     }
-07/16 22:24:24 [Server]   }
-07/16 22:24:24 [Server] CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
-07/16 22:24:24 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
-07/16 22:24:24 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
-07/16 22:24:24 texturebase.cpp(3133):ResourceHandleToData( maps/de_anubis/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
-07/16 22:24:24 [WorldRenderer] CWorldRendererMgr::ServiceWorldRequests long frame: 99.496279ms
-07/16 22:24:24 [ResourceSystem] Failed loading resource "maps/prefabs/misc/terrorist_team_intro_variant2/world_visibility.vvis_c" (ERROR_FILEOPEN: File not found)
-07/16 22:24:25 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
-07/16 22:24:25 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
-07/16 22:24:25 texturebase.cpp(3133):ResourceHandleToData( maps/prefabs/de_anubis/de_anubis_skybox/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
-07/16 22:24:25 [Server] CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
-07/16 22:24:25 [Server] SV:  IGameSystem::LoopActivateAllSystems {
-07/16 22:24:25 [Host] HO:  IGameSystem::LoopActivateAllSystems {
-07/16 22:24:25 [Host] HO:  } IGameSystem::LoopActivateAllSystems done
-07/16 22:24:25 [Server] SV:  } IGameSystem::LoopActivateAllSystems done
-07/16 22:24:25 [Server] Created physics for de_anubis
-07/16 22:24:25 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
-  used during construction differ from defaults. Please re-export the map.
-07/16 22:24:25 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
-  used during construction differ from defaults. Please re-export the map.
-07/16 22:24:25 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
-  used during construction differ from defaults. Please re-export the map.
-07/16 22:24:25 CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
-  used during construction differ from defaults. Please re-export the map.
-07/16 22:24:25 [Server] SV:  64 player server started
-07/16 22:24:25 [Server] CSource2Server::GameServerSteamAPIActivated()
-07/16 22:24:25 ClientPutInServer create new player controller [Bank]
-07/16 22:24:25 [Server] CRecipientFilter::AddAllPlayers - no recipients for this message, but 1 player in process of connecting was not included.
-07/16 22:24:25 [Server] [Bank] cl_interp_ratio='', LerpTime=0
-07/16 22:24:25 "Bank<0><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 2 willSwitch 0, 1.23 
-07/16 22:24:25 ClientPutInServer create new player controller [Rezan]
-07/16 22:24:25 [Server] [Rezan] cl_interp_ratio='', LerpTime=0
-07/16 22:24:25 "Rezan<1><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 3 willSwitch 0, 1.23 
-07/16 22:24:25 [HostStateManager] Host activate: Loading (de_anubis)
-07/16 22:24:25 "Bank<0><BOT><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 1.25 
-07/16 22:24:25 "Rezan<1><BOT><CT>" OnPreResetRound => CTMDBG, team 3  will switch 0 1.25 
-07/16 22:24:25 [CS2BombDamage] [Server] Unpacked damage data for 2 bomb sites (149554 values) on de_anubis.
-07/16 22:24:25 1.250000 Long frame (WarmupPeriod): 39.67ms elapsed, 57.01ms sim time, 1 ticks, 80..80.
-07/16 22:24:25 [SteamNetSockets] Got SDR network config.  Loaded revision 1783546117 OK
-07/16 22:24:25 [SteamNetSockets] SDR RelayNetworkStatus:  avail=Not Attempted  config=OK  anyrelay=Not Attempted   (No need for SDR client network access)
-[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
-07/16 22:24:28 [Server] SV:  Connection to Steam servers successful.
-07/16 22:24:28 [Server] SV:  ServerSteamID=[A:1:3683844096:50549] (90289102533099520).
-07/16 22:24:28 [STARTUP] {8.719} logged on to Steam
-07/16 22:24:28 [SteamNetSockets] Gameserver logged on to Steam, assigned identity steamid:90289102533099520
-07/16 22:24:28 [SteamNetSockets] AuthStatus (steamid:90289102533099520):  Attempting  (Requesting cert)
-07/16 22:24:28 [SteamNetSockets] Set SteamNetworkingSockets P2P_STUN_ServerList to '162.254.193.74:3478' as per SteamNetworkingSocketsSerialized
-07/16 22:24:28 [Server] SV:  VAC secure mode is activated.
-07/16 22:24:28 GC Connection established for server version 2000876, instance idx 1
-07/16 22:24:28 [STARTUP] {9.049} activated session on GC
-07/16 22:24:28 [SteamNetSockets] AuthStatus (steamid:90289102533099520):  OK  (OK)
-07/16 22:24:28 [SteamNetSockets] Certificate expires in 48h00m at 1784424268 (current time 1784251468), will renew in 46h00m
-07/16 22:25:05 autokick is disabled for Bank
-07/16 22:25:05 [ServerLog] rcon from "192.168.100.173:35706": command "status"
-07/16 22:25:05 Server:  Running [0.0.0.0:27015]
-07/16 22:25:05 Client:  Disconnected
-07/16 22:25:05 [EngineServiceManager] ----- Status -----
-07/16 22:25:05 [EngineServiceManager] @ Current  :  game
-07/16 22:25:05 [Server] source   : console
-07/16 22:25:05 [Server] hostname : [CS2]ASTRAL SERVER SKINS | KNIFE | WS | VIPNIGHT | RANKED
-07/16 22:25:05 [Server] spawn    : 1
-07/16 22:25:05 [Server] version  : 1.41.7.1/14171 10847 secure  public
-07/16 22:25:05 [Server] steamid  : [A:1:3683844096:50549] (90289102533099520)
-07/16 22:25:05 [Server] udp/ip   : 0.0.0.0:27015 (public 45.190.220.224:27015)
-07/16 22:25:05 [Server] os/type  : Linux dedicated
-07/16 22:25:05 [Server] players  : 0 humans, 2 bots (0 max) (not hibernating) (unreserved)
-07/16 22:25:05 [Server] ---------spawngroups----
-07/16 22:25:05 [Server] loaded spawngroup(  1)  : SV:  [1: de_anubis | main lump | mapload]
-07/16 22:25:05 [Server] loaded spawngroup(  2)  : SV:  [2: prefabs/misc/terrorist_team_intro | main lump | mapload | point_prefab]
-07/16 22:25:05 [Server] loaded spawngroup(  3)  : SV:  [3: prefabs/misc/team_select | main lump | mapload | point_prefab]
-07/16 22:25:05 [Server] loaded spawngroup(  4)  : SV:  [4: prefabs/misc/end_of_match | main lump | mapload | point_prefab]
-07/16 22:25:05 [Server] loaded spawngroup(  5)  : SV:  [5: prefabs/misc/counterterrorist_team_intro_variant2 | main lump | mapload | point_prefab]
-07/16 22:25:05 [Server] loaded spawngroup(  6)  : SV:  [6: prefabs/misc/terrorist_team_intro_variant2 | main lump | mapload | point_prefab]
-07/16 22:25:05 [Server] loaded spawngroup(  7)  : SV:  [7: prefabs/misc/counterterrorist_team_intro | main lump | mapload | point_prefab]
-07/16 22:25:05 [Server] loaded spawngroup(  8)  : SV:  [8: maps/prefabs/de_anubis/de_anubis_skybox | main lump | mapload | point_prefab]
-07/16 22:25:05 [Server] ---------players--------
-07/16 22:25:05 [Server]   id     time ping loss      state   rate adr name
-07/16 22:25:05 [Server]    0      BOT    0    0     active      0 'Bank'
-07/16 22:25:05 [Server]    1      BOT    0    0     active      0 'Rezan'
-07/16 22:25:05 [Server] #end
-07/16 22:25:22 autokick is disabled for Bank
-07/16 22:25:23 [ServerLog] rcon from "192.168.100.173:46540": command "meta list"
-07/16 22:25:26 62.593750 Long frame (WarmupPeriod): 15.63ms elapsed, 17.69ms sim time, 1 ticks, 4006..4006.
-07/16 22:26:00 autokick is disabled for Bank
-07/16 22:26:00 [ServerLog] rcon from "192.168.100.173:49848": command "meta load addons/counterstrikesharp/bin/linuxsteamrt64/counterstrikesharp"
-07/16 22:26:23 119.437500 Long frame (WarmupPeriod): 19.31ms elapsed, 1.60ms sim time, 1 ticks, 7644..7644.
-07/16 22:27:43 199.218750 Long frame (WarmupPeriod): 19.62ms elapsed, 1.73ms sim time, 1 ticks, 12750..12750.
-
-----------------------------------------------------
-( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ ) (Server Desligado)  2026-07-16 22:28:22 ( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ )
+( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ ) (Server Desligado)  2026-08-14 01:13:35 ( ̲̅:̲̅:̲̅:̲̅[̲̅ ̲̅]̲̅:̲̅:̲̅:̲̅ )
 ▬▬▬.◙.▬▬▬
 ═▂▄▄▓▄▄▂
 ◢◤ █▀🐒▀████▄▄▄▄◢◤

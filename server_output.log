@@ -8479,3 +8479,489 @@ Loaded libSDL3.so.0, got 0x55a378f42e30
 Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x55a378e106d0
 Visibility enabled.
 Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x55a378f439f0
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x560a2bfc8790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+dlopen failed trying to load:
+/root/.steam/sdk64/steamclient.so
+with error:
+/root/.steam/sdk64/steamclient.so: não é possível abrir arquivo compartilhado: Permissão negada
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x560a2c0e3e30
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x560a2bfb16d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x560a2c0e49f0
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x5559512c1790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+dlopen failed trying to load:
+/root/.steam/sdk64/steamclient.so
+with error:
+/root/.steam/sdk64/steamclient.so: não é possível abrir arquivo compartilhado: Permissão negada
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x5559513dce30
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x5559512aa6d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x5559513dd9f0
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x55fce0a83790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+dlopen failed trying to load:
+/root/.steam/sdk64/steamclient.so
+with error:
+/root/.steam/sdk64/steamclient.so: não é possível abrir arquivo compartilhado: Permissão negada
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x55fce0b9ee30
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x55fce0a6c6d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x55fce0b9f9f0
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x55b3896a8790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+dlopen failed trying to load:
+/root/.steam/sdk64/steamclient.so
+with error:
+/root/.steam/sdk64/steamclient.so: não é possível abrir arquivo compartilhado: Permissão negada
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x55b3897c3e30
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x55b3896916d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x55b3897c49f0
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x55a284920790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+dlopen failed trying to load:
+/root/.steam/sdk64/steamclient.so
+with error:
+/root/.steam/sdk64/steamclient.so: não é possível abrir arquivo compartilhado: Permissão negada
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x55a284a3be30
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x55a2849096d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x55a284a3c9f0
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x558c70ae2790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+dlopen failed trying to load:
+/root/.steam/sdk64/steamclient.so
+with error:
+/root/.steam/sdk64/steamclient.so: não é possível abrir arquivo compartilhado: Permissão negada
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x558c70bfde30
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x558c70acb6d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x558c70bfe9f0
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x55da128cf790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+dlopen failed trying to load:
+/root/.steam/sdk64/steamclient.so
+with error:
+/root/.steam/sdk64/steamclient.so: não é possível abrir arquivo compartilhado: Permissão negada
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x55da129eae30
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x55da128b86d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x55da129eb9f0
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x563c46ce8790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+dlopen failed trying to load:
+/root/.steam/sdk64/steamclient.so
+with error:
+/root/.steam/sdk64/steamclient.so: não é possível abrir arquivo compartilhado: Permissão negada
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x563c46e03e30
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x563c46cd16d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x563c46e049f0
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x561ea476a790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+dlopen failed trying to load:
+/root/.steam/sdk64/steamclient.so
+with error:
+/root/.steam/sdk64/steamclient.so: não é possível abrir arquivo compartilhado: Permissão negada
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x561ea4885e30
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x561ea47536d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x561ea48869f0
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x562809d28790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+dlopen failed trying to load:
+/root/.steam/sdk64/steamclient.so
+with error:
+/root/.steam/sdk64/steamclient.so: não é possível abrir arquivo compartilhado: Permissão negada
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x562809e43e30
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x562809d116d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x562809e449f0
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x55ec55c78790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+dlopen failed trying to load:
+/home/astral/.steam/sdk64/steamclient.so
+with error:
+/home/astral/.steam/sdk64/steamclient.so: não é possível abrir arquivo compartilhado: Arquivo ou diretório inexistente
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x55ec55d940f0
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x55ec55c616d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x55ec55d94a90
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x55571f602790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x55571f71fc70
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x55571f5eb6d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x55571f720470
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x55d620a3b790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x55d620b58c70
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x55d620a246d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x55d620b59470
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x556d92cd7790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x556d92df4c70
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x556d92cc06d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x556d92df5470
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x561b5960e790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x561b5972bc70
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x561b595f76d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x561b5972c470
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x55dc39062790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x55dc3917fc70
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x55dc3904b6d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x55dc39180470
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x556af77ca790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x556af78e7c70
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x556af77b36d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x556af78e8470
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x56019116f790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x56019128cc70
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x5601911586d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x56019128d470
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x56370ca7b790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x56370cb98c70
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x56370ca646d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x56370cb99470
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x55a28c5b6790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x55a28c6d3c70
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x55a28c59f6d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x55a28c6d4470
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x55f05c6f8790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x55f05c815c70
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x55f05c6e16d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x55f05c816470
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x5591752c5790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x5591753e2c70
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x5591752ae6d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x5591753e3470
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x5637bd895790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x5637bd9b2c70
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x5637bd87e6d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x5637bd9b3470
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x5558c34b7790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x5558c35d4c70
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x5558c34a06d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x5558c35d5470
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x557fd5c13790
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x557fd5d30c70
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x557fd5bfc6d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x557fd5d31470
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x55cf6b93dcc0
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x55cf6ba5be90
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x55cf6b9276d0
+Visibility enabled.
+Loaded /media/astral/HD/Counter-Strike2-Server/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x55cf6ba5c840

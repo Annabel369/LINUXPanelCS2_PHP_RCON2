@@ -450,6 +450,7 @@ $output_message = "Pronto para receber comandos.";
             <button type="button" onclick="sendCommand('stop')">Desligar</button>
             <button type="button" onclick="sendCommand('status')">Status</button>
             <button type="button" onclick="sendCommand('update')">Atualizar</button>
+            <button type="button" onclick="sendCommand('update_plugins')">Atualizar Plugins</button>
         </div>
 
         <h3><i class="fas fa-user-shield"></i> Comandos Rápidos Admin</h3>

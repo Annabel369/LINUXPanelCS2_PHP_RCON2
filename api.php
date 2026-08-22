@@ -118,7 +118,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                 $is_running = $response['is_running'] ?? false;
                 $status_color = $is_running ? 'lime' : 'red';
                 
-                if ($status_text === 'Atualizando') $status_color = 'gold';
+                if ($status_text === 'Atualizando' || $status_text === 'Atualizando Plugins') $status_color = 'gold';
 
                 $ram = $response['ram_usage'] ?? '0 MB';
                 $cpu = $response['cpu_usage'] ?? '0%';
@@ -142,6 +142,16 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
                 $response_output = "🚀 <span style='color: gold;'><strong>Processo de atualização iniciado!</strong></span><br>O servidor está sendo validado pela SteamCMD em segundo plano. Acompanhe o progresso no log abaixo.";
             } else {
                 $response_output = "❌ <span style='color: red;'>Erro na atualização: " . htmlspecialchars($response['error'] ?? 'desconhecido') . "</span>";
+            }
+            break;
+
+        case "update_plugins":
+            $response = callPythonAgent('/update_plugins', 'POST');
+            $success = $response['success'];
+            if ($success) {
+                $response_output = "🚀 <span style='color: gold;'><strong>Processo de atualização de plugins iniciado!</strong></span><br>O script auto-updater está rodando em segundo plano. Acompanhe o progresso no log abaixo.";
+            } else {
+                $response_output = "❌ <span style='color: red;'>Erro na atualização de plugins: " . htmlspecialchars($response['error'] ?? 'desconhecido') . "</span>";
             }
             break;
 
