@@ -7,14 +7,14 @@ $allow_registration = true;
 $host = 'localhost';
 $db   = 'mariusbd';
 $user = 'nexus_admin';
-$pass = 'Nexus@Master#2026';
+$pass = 'SUA_SENHA_AQUI';
 $charset = 'utf8mb4';
 // ----------------
 
 // server Rcon config 
 $cs2_rcon_host = '192.168.100.173';
 $cs2_rcon_port = 27015;
-$cs2_rcon_password = 'GZPWA3PyZ7zonPf';
+$cs2_rcon_password = 'SUA_SENHA_AQUI';
 $rcon_timeout = 3;
 // -----------------------------
 
